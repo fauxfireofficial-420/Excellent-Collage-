@@ -1,0 +1,2869 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Excellent Coaching - Premier educational institute for JEE, NEET, CBSE & competitive exam preparation with expert faculty and proven results.">
+    <meta name="keywords" content="coaching institute, JEE preparation, NEET coaching, CBSE classes, competitive exams, excellent coaching">
+    <meta name="author" content="Excellent Coaching">
+    <meta name="theme-color" content="#2a52be">
+    
+    <!-- Open Graph / Social Media Meta Tags -->
+    <meta property="og:title" content="Excellent Coaching | Premier Educational Institute">
+    <meta property="og:description" content="Where Excellence Meets Education - JEE, NEET, CBSE & competitive exam preparation">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.excellentcoaching.com">
+    <meta property="og:image" content="https://www.excellentcoaching.com/assets/social-preview.jpg">
+    
+    <!-- Favicon -->
+    <link rel="apple-touch-icon" sizes="180x180" href="/assets/favicon/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon/favicon-16x16.png">
+    <link rel="manifest" href="/assets/favicon/site.webmanifest">
+    
+    <title>Excellent Coaching | Premier Educational Institute</title>
+    
+    <!-- Preload Critical Resources -->
+    <link rel="preload" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" as="style">
+    <link rel="preload" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" as="style">
+    <link rel="preload" href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" as="style">
+    
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN" crossorigin="anonymous">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" integrity="sha512-z3gLpd7yknf1YoNbCzqRKc4qyor8gaKU1qmn+CShxbuBusANI9QpRohGBreCFkKxLhei6S9CQXFEbbKuqLg0DA==" crossorigin="anonymous" referrerpolicy="no-referrer">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- AOS Animation Library -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <!-- Main CSS -->
+    <style>
+        :root {
+            --primary-blue: #2a52be;
+            --dark-blue: #1a3a8f;
+            --accent-gold: #d4af37;
+            --light-gold: #f5e6ab;
+            --pure-white: #ffffff;
+            --light-gray: #f8f9fa;
+            --dark-bg: #121212;
+            --dark-card: #1e1e1e;
+            --dark-text: #e0e0e0;
+            --transition: all 0.4s cubic-bezier(0.25, 0.8, 0.25, 1);
+        }
+        
+        /* Base Styles */
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: var(--pure-white);
+            color: #333;
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+        
+        body.dark-mode {
+            background-color: var(--dark-bg);
+            color: var(--dark-text);
+        }
+        
+        /* Improved Dark Mode Text Visibility */
+        .dark-mode {
+            color: var(--dark-text) !important;
+        }
+        
+        .dark-mode .card-text,
+        .dark-mode .faculty-bio,
+        .dark-mode .author-title,
+        .dark-mode .form-control,
+        .dark-mode .modal-content,
+        .dark-mode .table,
+        .dark-mode .accordion-body,
+        .dark-mode .section-subtitle,
+        .dark-mode .contact-text p,
+        .dark-mode .footer-about,
+        .dark-mode .footer-contact p,
+        .dark-mode .copyright {
+            color: var(--dark-text) !important;
+        }
+        
+        .dark-mode .text-dark,
+        .dark-mode .text-black {
+            color: var(--dark-text) !important;
+        }
+        
+        .dark-mode .form-control {
+            background-color: var(--dark-card);
+            color: var(--dark-text);
+            border-color: #444;
+        }
+        
+        .dark-mode .table {
+            color: var(--dark-text);
+        }
+        .dark-mode .table-bordered {
+            border-color: #444;
+        }
+        .dark-mode .table-bordered th,
+        .dark-mode .table-bordered td {
+            border-color: #444;
+        }
+        
+        .dark-mode .accordion-button:not(.collapsed) {
+            color: var(--accent-gold);
+            background-color: rgba(42, 82, 190, 0.1);
+        }
+        .dark-mode .accordion-body {
+            background-color: var(--dark-card);
+        }
+        
+        h1, h2, h3, h4, h5, h6 {
+            font-family: 'Playfair Display', serif;
+            font-weight: 600;
+            line-height: 1.2;
+        }
+        
+        a {
+            text-decoration: none;
+            transition: var(--transition);
+        }
+        
+        img {
+            max-width: 100%;
+            height: auto;
+        }
+        
+        .section-padding {
+            padding: 5rem 0;
+        }
+        
+        .section-title {
+            font-size: 2.5rem;
+            font-weight: 700;
+            margin-bottom: 1.5rem;
+            color: var(--primary-blue);
+            position: relative;
+            display: inline-block;
+        }
+        
+        .dark-mode .section-title {
+            color: var(--accent-gold);
+        }
+        
+        .section-title:after {
+            content: '';
+            position: absolute;
+            bottom: -15px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80px;
+            height: 4px;
+            background-color: var(--accent-gold);
+            border-radius: 2px;
+        }
+        
+        .dark-mode .section-title:after {
+            background-color: var(--primary-blue);
+        }
+        
+        .section-subtitle {
+            font-size: 1.1rem;
+            color: #666;
+            max-width: 700px;
+            margin: 0 auto 3rem auto;
+            text-align: center;
+        }
+        
+        /* Skip to Content Link for Accessibility */
+        .skip-link {
+            position: absolute;
+            top: -40px;
+            left: 0;
+            background: var(--primary-blue);
+            color: white;
+            padding: 8px;
+            z-index: 100;
+            transition: var(--transition);
+        }
+        
+        .skip-link:focus {
+            top: 0;
+        }
+        
+        /* Header Styles */
+        .header {
+            background: linear-gradient(135deg, var(--primary-blue), var(--dark-blue));
+            padding: 0.8rem 0;
+            box-shadow: 0 4px 18px rgba(0, 0, 0, 0.1);
+            position: sticky;
+            top: 0;
+            z-index: 1030;
+            transition: var(--transition);
+        }
+        
+        .dark-mode .header {
+            background: linear-gradient(135deg, #1a1a2e, #16213e);
+            box-shadow: 0 4px 18px rgba(0, 0, 0, 0.3);
+        }
+        
+        .logo-container {
+            display: flex;
+            align-items: center;
+        }
+        
+        .logo-img {
+            height: 80px;
+            width: auto;
+            margin-right: 15px;
+            animation: spin 8s linear infinite;
+        }
+        
+        @keyframes spin {
+            0% { transform: rotateY(0deg); }
+            100% { transform: rotateY(360deg); }
+        }
+        
+        .brand-name {
+            font-size: 2rem;
+            font-weight: 700;
+            color: var(--pure-white);
+            text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.2);
+            letter-spacing: 0.5px;
+            margin-bottom: 0;
+        }
+        
+        .brand-tagline {
+            font-size: 0.9rem;
+            color: var(--light-gold);
+            font-weight: 300;
+            letter-spacing: 0.5px;
+            margin-bottom: 0;
+        }
+        
+        /* Navigation */
+        .navbar {
+            background-color: var(--primary-blue) !important;
+        }
+        
+        .dark-mode .navbar {
+            background-color: #1a1a2e !important;
+        }
+        
+        .nav-link {
+            color: rgba(255, 187, 0, 0.85) !important;
+            font-weight: 500;
+            transition: var(--transition);
+            margin: 0 8px;
+            padding: 0.5rem 1rem !important;
+            border-radius: 50px;
+            letter-spacing: 0.5px;
+        }
+        
+        .nav-link:hover, 
+        .nav-link.active {
+            color: var(--dark-bg) !important;
+            background-color: rgba(255, 255, 255, 0.15);
+            transform: translateY(-2px);
+        }
+        
+        .nav-emoji {
+            font-size: 1.2rem;
+            margin-right: 8px;
+            vertical-align: middle;
+        }
+        
+        .nav-link:hover .nav-emoji {
+            color: var(--accent-gold);
+        }
+        
+        /* Search Bar */
+        .search-bar {
+            max-width: 450px;
+            margin: 0 auto;
+            position: relative;
+        }
+        
+        .search-input {
+            border-radius: 50px;
+            padding: 10px 50px 10px 20px;
+            border: none;
+            box-shadow: 0 2px 12px rgba(0, 0, 0, 0.1);
+            font-size: 0.95rem;
+            width: 100%;
+        }
+        
+        .dark-mode .search-input {
+            background-color: #333;
+            color: white;
+        }
+        
+        .search-btn {
+            position: absolute;
+            right: 5px;
+            top: 50%;
+            transform: translateY(-50%);
+            background-color: var(--accent-gold);
+            color: #333;
+            border-radius: 50px;
+            width: 40px;
+            height: 40px;
+            border: none;
+            font-weight: 600;
+            transition: var(--transition);
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        
+        .search-btn:hover {
+            background-color: #e6c52e;
+            transform: translateY(-50%) scale(1.05);
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+        }
+        
+        /* Dark Mode Toggle */
+        .mode-toggle {
+            background: none;
+            border: none;
+            font-size: 1.4rem;
+            color: white;
+            cursor: pointer;
+            transition: var(--transition);
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        
+        .mode-toggle:hover {
+            background-color: rgba(255, 255, 255, 0.1);
+            color: var(--accent-gold);
+            transform: scale(1.1);
+        }
+        
+        /* Hero Section */
+        .hero-section {
+            background: linear-gradient(rgba(42, 82, 190, 0.9), rgba(26, 58, 143, 0.9)), 
+                        url('https://images.unsplash.com/photo-1523050854058-8df90110c9f1?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            color: white;
+            padding: 8rem 0;
+            position: relative;
+        }
+        
+        .dark-mode .hero-section {
+            background: linear-gradient(rgba(26, 26, 46, 0.9), rgba(22, 33, 62, 0.9)), 
+                        url('https://images.unsplash.com/photo-1523050854058-8df90110c9f1?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80');
+        }
+        
+        .hero-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.4);
+        }
+        
+        .hero-content {
+            position: relative;
+            z-index: 2;
+        }
+        
+        .hero-title {
+            font-size: 3.5rem;
+            font-weight: 700;
+            margin-bottom: 1.5rem;
+            line-height: 1.2;
+            text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.3);
+        }
+        
+        .hero-subtitle {
+            font-size: 1.3rem;
+            opacity: 0.95;
+            margin-bottom: 2.5rem;
+            max-width: 700px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        
+        /* Buttons */
+        .btn-primary-custom {
+            background-color: var(--accent-gold);
+            color: #333;
+            border: none;
+            padding: 12px 32px;
+            font-weight: 600;
+            border-radius: 50px;
+            transition: var(--transition);
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+            letter-spacing: 0.5px;
+        }
+        
+        .btn-primary-custom:hover {
+            background-color: #e6c52e;
+            transform: translateY(-3px);
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+            color: #333;
+        }
+        
+        .btn-outline-custom {
+            border: 2px solid white;
+            color: white;
+            background: transparent;
+            padding: 10px 30px;
+            font-weight: 500;
+            border-radius: 50px;
+            transition: var(--transition);
+        }
+        
+        .btn-outline-custom:hover {
+            background-color: rgba(255, 255, 255, 0.15);
+            color: white;
+            transform: translateY(-3px);
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+        }
+        
+        /* Cards */
+        .subject-card {
+            border: none;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+            transition: var(--transition);
+            margin-bottom: 30px;
+            cursor: pointer;
+            background-color: var(--pure-white);
+            height: 100%;
+        }
+        
+        .dark-mode .subject-card {
+            background-color: var(--dark-card);
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+        }
+        
+        .subject-card:hover {
+            transform: translateY(-12px);
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+        }
+        
+        .subject-icon {
+            font-size: 2.8rem;
+            margin-bottom: 1.5rem;
+            color: var(--primary-blue);
+            transition: var(--transition);
+        }
+        
+        .subject-card:hover .subject-icon {
+            transform: scale(1.1);
+            color: var(--accent-gold);
+        }
+        
+        .card-title {
+            font-weight: 700;
+            color: var(--primary-blue);
+            margin-bottom: 1rem;
+            font-size: 1.4rem;
+        }
+        
+        .dark-mode .card-title {
+            color: var(--accent-gold);
+        }
+        
+        .card-text {
+            color: #666;
+            margin-bottom: 1.5rem;
+        }
+        
+        .dark-mode .card-text {
+            color: var(--dark-text);
+        }
+        
+        .card-highlight {
+            background-color: rgba(212, 175, 55, 0.1);
+            padding: 8px 15px;
+            border-radius: 5px;
+            font-size: 0.9rem;
+            color: #555;
+            display: inline-block;
+            margin-bottom: 1rem;
+        }
+        
+        .dark-mode .card-highlight {
+            background-color: rgba(212, 175, 55, 0.2);
+            color: var(--dark-text);
+        }
+        
+        /* Features Section */
+        .feature-box {
+            text-align: center;
+            padding: 2rem 1.5rem;
+            border-radius: 12px;
+            transition: var(--transition);
+            height: 100%;
+            background-color: var(--pure-white);
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+        }
+        
+        .dark-mode .feature-box {
+            background-color: var(--dark-card);
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+        }
+        
+        .feature-box:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+        }
+        
+        .feature-icon {
+            font-size: 2.5rem;
+            color: var(--accent-gold);
+            margin-bottom: 1.5rem;
+        }
+        
+        .feature-title {
+            font-weight: 600;
+            margin-bottom: 1rem;
+            color: var(--primary-blue);
+        }
+        
+        .dark-mode .feature-title {
+            color: var(--accent-gold);
+        }
+        
+        /* Stats Section */
+        .stats-section {
+            background: linear-gradient(135deg, var(--primary-blue), var(--dark-blue));
+            padding: 5rem 0;
+            color: white;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .stats-section:before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: url('https://images.unsplash.com/photo-1523050854058-8df90110c9f1?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80') center/cover;
+            opacity: 0.15;
+        }
+        
+        .stat-item {
+            text-align: center;
+            padding: 0 1.5rem;
+            position: relative;
+            z-index: 2;
+        }
+        
+        .stat-number {
+            font-size: 3rem;
+            font-weight: 700;
+            margin-bottom: 0.5rem;
+            color: var(--accent-gold);
+            font-family: 'Playfair Display', serif;
+        }
+        
+        .stat-label {
+            font-size: 1.1rem;
+            opacity: 0.9;
+            font-weight: 500;
+        }
+        
+        /* Testimonials */
+        .testimonial-section {
+            background-color: var(--light-gray);
+            padding: 5rem 0;
+        }
+        
+        .dark-mode .testimonial-section {
+            background-color: #1a1a1a;
+        }
+        
+        .testimonial-card {
+            background-color: var(--pure-white);
+            border-radius: 12px;
+            padding: 2rem;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+            height: 100%;
+            position: relative;
+            border-top: 4px solid var(--accent-gold);
+        }
+        
+        .dark-mode .testimonial-card {
+            background-color: var(--dark-card);
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+        }
+        
+        .testimonial-text {
+            font-style: italic;
+            margin-bottom: 1.5rem;
+            position: relative;
+            padding-left: 1.5rem;
+        }
+        
+        .testimonial-text:before {
+            content: '"';
+            position: absolute;
+            left: 0;
+            top: -10px;
+            font-size: 3rem;
+            color: rgba(212, 175, 55, 0.2);
+            font-family: 'Playfair Display', serif;
+        }
+        
+        .testimonial-author {
+            display: flex;
+            align-items: center;
+        }
+        
+        .author-img {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            object-fit: cover;
+            margin-right: 1rem;
+            border: 2px solid var(--accent-gold);
+        }
+        
+        .author-name {
+            font-weight: 600;
+            margin-bottom: 0.2rem;
+        }
+        
+        .author-title {
+            font-size: 0.85rem;
+            color: #666;
+        }
+        
+        .dark-mode .author-title {
+            color: var(--dark-text);
+        }
+        
+        /* Faculty Cards */
+        .faculty-card {
+            border: none;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+            transition: var(--transition);
+            margin-bottom: 30px;
+            background-color: var(--pure-white);
+        }
+        
+        .dark-mode .faculty-card {
+            background-color: var(--dark-card);
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+        }
+        
+        .faculty-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+        }
+        
+        .faculty-img {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+        }
+        
+        .faculty-body {
+            padding: 1.5rem;
+        }
+        
+        .faculty-name {
+            font-weight: 700;
+            color: var(--primary-blue);
+            margin-bottom: 0.5rem;
+        }
+        
+        .dark-mode .faculty-name {
+            color: var(--accent-gold);
+        }
+        
+        .faculty-title {
+            color: var(--accent-gold);
+            font-weight: 500;
+            margin-bottom: 1rem;
+            font-size: 0.95rem;
+        }
+        
+        .faculty-bio {
+            color: #666;
+            margin-bottom: 1.5rem;
+            font-size: 0.95rem;
+        }
+        
+        .dark-mode .faculty-bio {
+            color: var(--dark-text);
+        }
+        
+        .social-links a {
+            color: #666;
+            margin-right: 12px;
+            font-size: 1.1rem;
+            transition: var(--transition);
+        }
+        
+        .dark-mode .social-links a {
+            color: #aaa;
+        }
+        
+        .social-links a:hover {
+            color: var(--primary-blue);
+            transform: translateY(-3px);
+        }
+        
+        .dark-mode .social-links a:hover {
+            color: var(--accent-gold);
+        }
+        
+        /* Gallery */
+        .gallery-section {
+            padding: 5rem 0;
+            background-color: var(--light-gray);
+        }
+        
+        .dark-mode .gallery-section {
+            background-color: #1a1a1a;
+        }
+        
+        .gallery-item {
+            border-radius: 12px;
+            overflow: hidden;
+            margin-bottom: 30px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+            transition: var(--transition);
+            height: 250px;
+            position: relative;
+        }
+        
+        .gallery-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: var(--transition);
+        }
+        
+        .gallery-item:hover img {
+            transform: scale(1.05);
+        }
+        
+        .gallery-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(to top, rgba(0, 0, 0, 0.7), transparent);
+            display: flex;
+            align-items: flex-end;
+            padding: 1.5rem;
+            opacity: 0;
+            transition: var(--transition);
+        }
+        
+        .gallery-item:hover .gallery-overlay {
+            opacity: 1;
+        }
+        
+        .gallery-caption {
+            color: white;
+            transform: translateY(20px);
+            transition: var(--transition);
+        }
+        
+        .gallery-item:hover .gallery-caption {
+            transform: translateY(0);
+        }
+        
+        /* Contact Section */
+        .contact-section {
+            padding: 5rem 0;
+        }
+        
+        .contact-info {
+            background: linear-gradient(135deg, var(--primary-blue), var(--dark-blue));
+            padding: 3rem;
+            border-radius: 12px;
+            color: white;
+            height: 100%;
+        }
+        
+        .contact-title {
+            font-size: 1.8rem;
+            margin-bottom: 2rem;
+            position: relative;
+            padding-bottom: 1rem;
+        }
+        
+        .contact-title:after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 60px;
+            height: 3px;
+            background-color: var(--accent-gold);
+        }
+        
+        .contact-detail {
+            margin-bottom: 1.5rem;
+            display: flex;
+            align-items: flex-start;
+        }
+        
+        .contact-icon {
+            font-size: 1.3rem;
+            color: var(--accent-gold);
+            margin-right: 1rem;
+            margin-top: 3px;
+        }
+        
+        .contact-text h5 {
+            font-weight: 600;
+            margin-bottom: 0.3rem;
+        }
+        
+        .contact-text p {
+            opacity: 0.9;
+            margin-bottom: 0;
+        }
+        
+        .contact-form {
+            background-color: var(--pure-white);
+            padding: 3rem;
+            border-radius: 12px;
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+            height: 100%;
+        }
+        
+        .dark-mode .contact-form {
+            background-color: var(--dark-card);
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+        }
+        
+        .form-control {
+            padding: 12px 15px;
+            border-radius: 8px;
+            margin-bottom: 1.5rem;
+            border: 1px solid #ddd;
+        }
+        
+        .dark-mode .form-control {
+            background-color: #2a2a2a;
+            border-color: #444;
+            color: var(--dark-text);
+        }
+        
+        .form-control:focus {
+            box-shadow: none;
+            border-color: var(--primary-blue);
+        }
+        
+        /* Footer */
+        .footer {
+            background: linear-gradient(135deg, var(--primary-blue), var(--dark-blue));
+            color: white;
+            padding: 4rem 0 0;
+            position: relative;
+        }
+        
+        .dark-mode .footer {
+            background: linear-gradient(135deg, #1a1a2e, #16213e);
+        }
+        
+        .footer:before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: url('https://images.unsplash.com/photo-1523050854058-8df90110c9f1?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80') center/cover;
+            opacity: 0.1;
+        }
+        
+        .footer-content {
+            position: relative;
+            z-index: 2;
+        }
+        
+        .footer-title {
+            font-size: 1.5rem;
+            font-weight: 700;
+            margin-bottom: 1.5rem;
+            position: relative;
+            display: inline-block;
+        }
+        
+        .footer-title:after {
+            content: '';
+            position: absolute;
+            bottom: -8px;
+            left: 0;
+            width: 50px;
+            height: 3px;
+            background-color: var(--accent-gold);
+        }
+        
+        .footer-logo {
+            display: flex;
+            align-items: center;
+            margin-bottom: 1.5rem;
+        }
+        
+        .footer-brand {
+            font-size: 1.5rem;
+            font-weight: 700;
+        }
+        
+        .footer-about {
+            opacity: 0.9;
+            margin-bottom: 1.5rem;
+        }
+        
+        .footer-links ul {
+            list-style: none;
+            padding-left: 0;
+        }
+        
+        .footer-links li {
+            margin-bottom: 0.8rem;
+        }
+        
+        .footer-links a {
+            color: rgba(255, 255, 255, 0.85);
+            text-decoration: none;
+            transition: var(--transition);
+            display: flex;
+            align-items: center;
+        }
+        
+        .footer-links a:hover {
+            color: var(--accent-gold);
+            transform: translateX(5px);
+        }
+        
+        .footer-links a i {
+            margin-right: 8px;
+            font-size: 0.8rem;
+        }
+        
+        .footer-contact p {
+            display: flex;
+            align-items: flex-start;
+            margin-bottom: 1rem;
+            opacity: 0.9;
+        }
+        
+        .footer-contact i {
+            margin-right: 10px;
+            color: var(--accent-gold);
+            margin-top: 3px;
+        }
+        
+        .social-icons a {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 40px;
+            height: 40px;
+            background-color: rgba(255, 255, 255, 0.1);
+            color: white;
+            border-radius: 50%;
+            margin-right: 10px;
+            transition: var(--transition);
+        }
+        
+        .social-icons a:hover {
+            background-color: var(--accent-gold);
+            color: #333;
+            transform: translateY(-5px);
+        }
+        
+        .copyright {
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            padding-top: 1.5rem;
+            margin-top: 3rem;
+            text-align: center;
+            opacity: 0.8;
+            font-size: 0.9rem;
+        }
+        
+        /* Back to Top Button */
+        .back-to-top {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            width: 50px;
+            height: 50px;
+            background-color: var(--accent-gold);
+            color: #333;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.2rem;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+            z-index: 99;
+            opacity: 0;
+            visibility: hidden;
+            transition: var(--transition);
+        }
+        
+        .back-to-top.active {
+            opacity: 1;
+            visibility: visible;
+        }
+        
+        .back-to-top:hover {
+            background-color: #e6c52e;
+            transform: translateY(-3px);
+        }
+        
+        /* Modal Styles */
+        .modal-content {
+            border-radius: 15px;
+            border: none;
+            overflow: hidden;
+        }
+        
+        .modal-header {
+            background: linear-gradient(135deg, var(--primary-blue), var(--dark-blue));
+            color: white;
+            border-radius: 0 !important;
+            padding: 1.5rem;
+        }
+        
+        .modal-title {
+            font-weight: 700;
+            font-size: 1.5rem;
+            display: flex;
+            align-items: center;
+        }
+        
+        .modal-title i {
+            margin-right: 12px;
+            font-size: 1.8rem;
+        }
+        
+        .close {
+            color: white;
+            opacity: 1;
+            font-size: 1.5rem;
+        }
+        
+        /* User Auth Button Styles */
+        #userAuthBtn {
+            font-size: 1.4rem;
+            color: rgba(255, 255, 255, 0.85);
+            padding: 0.25rem 0.5rem;
+            transition: var(--transition);
+        }
+        
+        #userAuthBtn:hover {
+            color: var(--accent-gold);
+            transform: scale(1.1);
+        }
+        
+        /* Modal Styles */
+        #authModal .modal-content {
+            border-radius: 12px;
+            overflow: hidden;
+        }
+        
+        #authModal .nav-tabs {
+            border-bottom: 2px solid #eee;
+        }
+        
+        #authModal .nav-link {
+            color: #666;
+            font-weight: 500;
+            border: none;
+            padding: 0.75rem;
+            position: relative;
+        }
+        
+        #authModal .nav-link.active {
+            color: var(--primary-blue);
+            background-color: transparent;
+        }
+        
+        #authModal .nav-link.active:after {
+            content: '';
+            position: absolute;
+            bottom: -2px;
+            left: 0;
+            width: 100%;
+            height: 3px;
+            background-color: var(--primary-blue);
+        }
+        
+        .social-btn {
+            width: 40px;
+            height: 40px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        
+        /* Dark Mode Styles */
+        body.dark-mode #authModal .modal-content {
+            background-color: var(--dark-card);
+            border: 1px solid #333;
+        }
+        
+        body.dark-mode #authModal .nav-tabs {
+            border-bottom-color: #444;
+        }
+        
+        body.dark-mode #authModal .nav-link {
+            color: #aaa;
+        }
+        
+        body.dark-mode #authModal .nav-link.active {
+            color: var(--accent-gold);
+        }
+        
+        body.dark-mode #authModal .nav-link.active:after {
+            background-color: var(--accent-gold);
+        }
+        
+        body.dark-mode #authModal .form-control {
+            background-color: #2a2a2a;
+            border-color: #444;
+            color: white;
+        }
+        
+        body.dark-mode #authModal .form-control:focus {
+            border-color: var(--accent-gold);
+            box-shadow: 0 0 0 0.25rem rgba(212, 175, 55, 0.25);
+        }
+        
+        body.dark-mode .social-btn {
+            border-color: #666;
+            color: var(--dark-text);
+        }
+        
+        body.dark-mode .social-btn:hover {
+            background-color: #333;
+        }
+        
+        /* Responsive Adjustments */
+        @media (max-width: 1199.98px) {
+            .hero-title {
+                font-size: 3rem;
+            }
+            
+            .section-title {
+                font-size: 2.2rem;
+            }
+        }
+        
+        @media (max-width: 991.98px) {
+            .hero-title {
+                font-size: 2.8rem;
+            }
+            
+            .hero-subtitle {
+                font-size: 1.1rem;
+            }
+            
+            .section-padding {
+                padding: 4rem 0;
+            }
+        }
+        
+        @media (max-width: 767.98px) {
+            .header {
+                padding: 0.6rem 0;
+            }
+            
+            .brand-name {
+                font-size: 1.5rem;
+            }
+            
+            .brand-tagline {
+                font-size: 0.75rem;
+            }
+            
+            .hero-section {
+                padding: 6rem 0;
+                background-attachment: scroll;
+            }
+            
+            .hero-title {
+                font-size: 2.2rem;
+            }
+            
+            .hero-subtitle {
+                font-size: 1rem;
+            }
+            
+            .section-title {
+                font-size: 1.8rem;
+            }
+            
+            .footer-title {
+                font-size: 1.3rem;
+            }
+        }
+        
+        @media (max-width: 575.98px) {
+            .hero-section {
+                padding: 4rem 0;
+            }
+            
+            .hero-title {
+                font-size: 1.8rem;
+            }
+            
+            .btn-primary-custom, 
+            .btn-outline-custom {
+                padding: 10px 20px;
+                font-size: 0.9rem;
+                display: block;
+                width: 100%;
+                margin-bottom: 1rem;
+            }
+            
+            .section-title {
+                font-size: 1.6rem;
+            }
+            
+            .stat-number {
+                font-size: 2.5rem;
+            }
+            
+            .contact-info, 
+            .contact-form {
+                padding: 2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Skip to Content Link -->
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+    
+    <!-- Header Section -->
+    <header class="header">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-4 col-md-6 logo-container">
+                    <img src="EC.png" alt="Excellent Coaching Logo" class="logo-img" width="200" height="200">
+                    <div>
+                        <div class="brand-name">Excellent Coaching</div>
+                        <div class="brand-tagline">Where Excellence Meets Education</div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 order-lg-2 order-md-3 order-3 text-end">
+                    <button class="mode-toggle" id="modeToggle" aria-label="Toggle dark mode">
+                        <i class="fas fa-moon"></i>
+                    </button>
+                </div>
+                <div class="col-lg-4 col-md-12 order-lg-3 order-md-2 order-2 mt-md-3 mt-lg-0">
+                    <div class="search-bar">
+                        <input type="text" class="form-control search-input" placeholder="Search courses, faculty..." aria-label="Search courses and faculty">
+                        <button class="btn search-btn" type="submit" aria-label="Search">
+                            <i class="fas fa-search"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+    
+    <!-- Main Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark" aria-label="Main navigation">
+        <div class="container">
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav mx-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#home"><span class="nav-emoji">🏠</span> Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#courses"><span class="nav-emoji">📚</span> Courses</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#faculty"><span class="nav-emoji">👨‍🏫</span> Faculty</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#admission"><span class="nav-emoji">📝</span> Admission</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#gallery"><span class="nav-emoji">📷</span> Gallery</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#testimonials"><span class="nav-emoji">🌟</span> Testimonials</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact"><span class="nav-emoji">📞</span> Contact</a>
+                    </li>
+                    <li class="nav-item">
+                        <button class="nav-link btn btn-link" id="userAuthBtn" aria-label="User Account">
+                            <i class="fas fa-user-circle nav-emoji"></i>
+                        </button>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main id="main-content">
+        <!-- Hero Section -->
+        <section class="hero-section" id="home">
+            <div class="hero-overlay"></div>
+            <div class="container text-center hero-content" data-aos="fade-up">
+                <h1 class="hero-title">Unlock Your Academic Potential</h1>
+                <p class="hero-subtitle">Join Excellent Coaching and experience personalized learning with our expert faculty, comprehensive study materials, and proven teaching methodologies that have helped thousands of students achieve their dreams.</p>
+                <div class="cta-buttons">
+                    <a href="#admission" class="btn btn-primary-custom me-3">Enroll Now</a>
+                    <a href="#courses" class="btn btn-outline-custom">Learn More</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section class="container section-padding">
+            <div class="row align-items-center">
+                <div class="col-lg-6 mb-5 mb-lg-0" data-aos="fade-right">
+                    <h2 class="section-title">About Excellent Coaching</h2>
+                    <p>Founded in 2010, Excellent Coaching has established itself as a premier educational institute dedicated to academic excellence. Our mission is to provide high-quality education that empowers students to achieve their full potential.</p>
+                    <p>With a team of highly qualified faculty members, state-of-the-art facilities, and a student-centered approach, we create an environment that fosters learning, critical thinking, and personal growth.</p>
+                    <div class="row mt-4">
+                        <div class="col-md-6 mb-3">
+                            <div class="d-flex">
+                                <i class="fas fa-check-circle text-success me-2 mt-1"></i>
+                                <span>15+ Years of Excellence</span>
+                            </div>
+                        </div>
+                        <div class="col-md-6 mb-3">
+                            <div class="d-flex">
+                                <i class="fas fa-check-circle text-success me-2 mt-1"></i>
+                                <span>50+ Expert Faculty Members</span>
+                            </div>
+                        </div>
+                        <div class="col-md-6 mb-3">
+                            <div class="d-flex">
+                                <i class="fas fa-check-circle text-success me-2 mt-1"></i>
+                                <span>10,000+ Successful Students</span>
+                            </div>
+                        </div>
+                        <div class="col-md-6 mb-3">
+                            <div class="d-flex">
+                                <i class="fas fa-check-circle text-success me-2 mt-1"></i>
+                                <span>95% Satisfaction Rate</span>
+                            </div>
+                        </div>
+                    </div>
+                    <a href="#about" class="btn btn-primary-custom mt-3">Read More</a>
+                </div>
+                <div class="col-lg-6" data-aos="fade-left">
+                    <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1471&q=80" alt="Students learning" class="img-fluid rounded-3 shadow" loading="lazy">
+                </div>
+            </div>
+        </section>
+
+        <!-- Subjects Section -->
+        <section class="container section-padding" id="courses">
+            <h2 class="text-center section-title" data-aos="fade-up">Our Courses</h2>
+            <p class="text-center section-subtitle" data-aos="fade-up" data-aos-delay="100">We offer comprehensive courses designed to meet the needs of students at all levels, from school to competitive exams.</p>
+            <div class="row">
+                <!-- Physics Card -->
+                 <div class="col-md-4 mb-4" data-bs-toggle="modal" data-bs-target="#physicsModal" data-aos="fade-up" data-aos-delay="200">
+                    <div class="card subject-card">
+                        <div class="card-body text-center p-4">
+                            <div class="subject-icon">🧲</div>
+                            <h3 class="card-title">Physics</h3>
+                            <span class="card-highlight">JEE | NEET | Boards</span>
+                            <p class="card-text">Master classical mechanics, thermodynamics, electromagnetism, and modern physics with our structured program.</p>
+                            <button class="btn btn-sm btn-outline-primary">View Details</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Math Card -->
+                <div class="col-md-4 mb-4" data-bs-toggle="modal" data-bs-target="#mathModal" data-aos="fade-up" data-aos-delay="300">
+                    <div class="card subject-card">
+                        <div class="card-body text-center p-4">
+                            <div class="subject-icon">➗</div>
+                            <h3 class="card-title">Mathematics</h3>
+                            <span class="card-highlight">JEE | CBSE | ICSE</span>
+                            <p class="card-text">From algebra to calculus, we make complex mathematical concepts clear and approachable.</p>
+                            <button class="btn btn-sm btn-outline-primary">View Details</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Chemistry Card -->
+                <div class="col-md-4 mb-4" data-bs-toggle="modal" data-bs-target="#chemistryModal" data-aos="fade-up" data-aos-delay="400">
+                    <div class="card subject-card">
+                        <div class="card-body text-center p-4">
+                            <div class="subject-icon">🧪</div>
+                            <h3 class="card-title">Chemistry</h3>
+                            <span class="card-highlight">NEET | JEE | Olympiad</span>
+                            <p class="card-text">Explore physical, organic, and inorganic chemistry with our hands-on learning approach.</p>
+                            <button class="btn btn-sm btn-outline-primary">View Details</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Biology Card -->
+                <div class="col-md-4 mb-4" data-bs-toggle="modal" data-bs-target="#biologyModal" data-aos="fade-up" data-aos-delay="200">
+                    <div class="card subject-card">
+                        <div class="card-body text-center p-4">
+                            <div class="subject-icon">🧬</div>
+                            <h3 class="card-title">Biology</h3>
+                            <span class="card-highlight">NEET | AIIMS | Boards</span>
+                            <p class="card-text">Comprehensive coverage of botany, zoology, and human physiology for medical aspirants.</p>
+                            <button class="btn btn-sm btn-outline-primary">View Details</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- English Card -->
+                <div class="col-md-4 mb-4" data-bs-toggle="modal" data-bs-target="#englishModal" data-aos="fade-up" data-aos-delay="300">
+                    <div class="card subject-card">
+                        <div class="card-body text-center p-4">
+                            <div class="subject-icon">📖</div>
+                            <h3 class="card-title">English</h3>
+                            <span class="card-highlight">IELTS | TOEFL | Boards</span>
+                            <p class="card-text">Enhance your language skills, literature analysis, and communication abilities.</p>
+                            <button class="btn btn-sm btn-outline-primary">View Details</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Computer Science Card -->
+                <div class="col-md-4 mb-4" data-bs-toggle="modal" data-bs-target="#csModal" data-aos="fade-up" data-aos-delay="400">
+                    <div class="card subject-card">
+                        <div class="card-body text-center p-4">
+                            <div class="subject-icon">💻</div>
+                            <h3 class="card-title">Computer Science</h3>
+                            <span class="card-highlight">JEE | B.Tech | Olympiad</span>
+                            <p class="card-text">Master programming, algorithms, data structures, and modern computing concepts.</p>
+                            <button class="btn btn-sm btn-outline-primary">View Details</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="text-center mt-4" data-aos="fade-up">
+                <a href="Courses.html" class="btn btn-primary-custom">View All Courses</a>
+            </div>
+        </section>
+
+        <!-- Features Section -->
+        <section class="container section-padding bg-light rounded-3">
+            <h2 class="text-center section-title" data-aos="fade-up">Why Choose Us?</h2>
+            <p class="text-center section-subtitle" data-aos="fade-up" data-aos-delay="100">We are committed to providing the best educational experience for our students</p>
+            <div class="row">
+                <div class="col-md-4 mb-4" data-aos="fade-up" data-aos-delay="200">
+                    <div class="feature-box">
+                        <div class="feature-icon"><i class="fas fa-chalkboard-teacher"></i></div>
+                        <h4 class="feature-title">Expert Faculty</h4>
+                        <p>Our teachers are subject matter experts with advanced degrees and years of teaching experience.</p>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4" data-aos="fade-up" data-aos-delay="300">
+                    <div class="feature-box">
+                        <div class="feature-icon"><i class="fas fa-book-open"></i></div>
+                        <h4 class="feature-title">Comprehensive Study Material</h4>
+                        <p>Carefully curated study materials, practice papers, and reference guides for each subject.</p>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4" data-aos="fade-up" data-aos-delay="400">
+                    <div class="feature-box">
+                        <div class="feature-icon"><i class="fas fa-user-friends"></i></div>
+                        <h4 class="feature-title">Personalized Attention</h4>
+                        <p>Small batch sizes ensure each student gets individual focus and customized guidance.</p>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4" data-aos="fade-up" data-aos-delay="200">
+                    <div class="feature-box">
+                        <div class="feature-icon"><i class="fas fa-chart-line"></i></div>
+                        <h4 class="feature-title">Proven Results</h4>
+                        <p>95% of our students achieve their target grades with many securing top ranks in competitive exams.</p>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4" data-aos="fade-up" data-aos-delay="300">
+                    <div class="feature-box">
+                        <div class="feature-icon"><i class="fas fa-flask"></i></div>
+                        <h4 class="feature-title">Modern Labs</h4>
+                        <p>Well-equipped physics, chemistry, biology, and computer labs for practical learning.</p>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4" data-aos="fade-up" data-aos-delay="400">
+                    <div class="feature-box">
+                        <div class="feature-icon"><i class="fas fa-medal"></i></div>
+                        <h4 class="feature-title">Competitive Edge</h4>
+                        <p>Special programs for Olympiads, NTSE, KVPY, and other prestigious competitions.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Stats Section -->
+        <section class="stats-section">
+            <div class="container">
+                <div class="row text-center">
+                    <div class="col-md-3 col-6 mb-4 mb-md-0" data-aos="fade-up" data-aos-delay="200">
+                        <div class="stat-item">
+                            <div class="stat-number">15+</div>
+                            <div class="stat-label">Years of Excellence</div>
+                        </div>
+                    </div>
+                    <div class="col-md-3 col-6 mb-4 mb-md-0" data-aos="fade-up" data-aos-delay="300">
+                        <div class="stat-item">
+                            <div class="stat-number">50+</div>
+                            <div class="stat-label">Expert Faculty</div>
+                        </div>
+                    </div>
+                    <div class="col-md-3 col-6" data-aos="fade-up" data-aos-delay="400">
+                        <div class="stat-item">
+                            <div class="stat-number">10K+</div>
+                            <div class="stat-label">Successful Students</div>
+                        </div>
+                    </div>
+                    <div class="col-md-3 col-6" data-aos="fade-up" data-aos-delay="500">
+                        <div class="stat-item">
+                            <div class="stat-number">95%</div>
+                            <div class="stat-label">Success Rate</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Faculty Section -->
+        <section class="faculty-section section-padding" id="faculty">
+            <div class="container">
+                <h2 class="text-center section-title" data-aos="fade-up">Our Distinguished Faculty</h2>
+                <p class="text-center section-subtitle" data-aos="fade-up" data-aos-delay="100">Learn from the best educators in their respective fields</p>
+                <div class="row">
+                    <div class="col-md-4 mb-4" data-aos="fade-up" data-aos-delay="200">
+                        <div class="faculty-card">
+                            <img src="https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=687&q=80" alt="Dr. Robert Johnson" class="faculty-img" loading="lazy">
+                            <div class="faculty-body">
+                                <h5 class="faculty-name">Dr. Robert Johnson</h5>
+                                <div class="faculty-title">Physics Department Head</div>
+                                <p class="faculty-bio">PhD in Physics from MIT with 15 years of teaching experience. Specializes in quantum mechanics and thermodynamics.</p>
+                                <div class="social-links">
+                                    <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                                    <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                                    <a href="#" aria-label="Email"><i class="fas fa-envelope"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4 mb-4" data-aos="fade-up" data-aos-delay="300">
+                        <div class="faculty-card">
+                            <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=687&q=80" alt="Prof. Sarah Williams" class="faculty-img" loading="lazy">
+                            <div class="faculty-body">
+                                <h5 class="faculty-name">Prof. Sarah Williams</h5>
+                                <div class="faculty-title">Mathematics Department</div>
+                                <p class="faculty-bio">MSc in Mathematics from Cambridge with 10 years experience. Expert in calculus and mathematical modeling.</p>
+                                <div class="social-links">
+                                    <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                                    <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                                    <a href="#" aria-label="Email"><i class="fas fa-envelope"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4 mb-4" data-aos="fade-up" data-aos-delay="400">
+                        <div class="faculty-card">
+                            <img src="https://images.unsplash.com/photo-1544717305-2782549b5136?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=687&q=80" alt="Dr. Emily Chen" class="faculty-img" loading="lazy">
+                            <div class="faculty-body">
+                                <h5 class="faculty-name">Dr. Emily Chen</h5>
+                                <div class="faculty-title">Chemistry Department Head</div>
+                                <p class="faculty-bio">PhD in Organic Chemistry from Stanford. 12 years experience teaching chemistry at premier institutes.</p>
+                                <div class="social-links">
+                                    <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                                    <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                                    <a href="#" aria-label="Email"><i class="fas fa-envelope"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="text-center mt-4" data-aos="fade-up">
+                    <a href="Faculty.html" class="btn btn-primary-custom">Meet All Faculty</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials Section -->
+        <section class="testimonial-section section-padding" id="testimonials">
+            <div class="container">
+                <h2 class="text-center section-title" data-aos="fade-up">What Our Students Say</h2>
+                <p class="text-center section-subtitle" data-aos="fade-up" data-aos-delay="100">Success stories from our alumni community</p>
+                <div class="row">
+                    <div class="col-md-4 mb-4" data-aos="fade-up" data-aos-delay="200">
+                        <div class="testimonial-card">
+                            <p class="testimonial-text">Excellent Coaching transformed my approach to learning. The faculty's dedication and personalized attention helped me secure AIR 24 in JEE Advanced.</p>
+                            <div class="testimonial-author">
+                                <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=687&q=80" alt="Rahul Sharma" class="author-img" loading="lazy">
+                                <div>
+                                    <div class="author-name">Rahul Sharma</div>
+                                    <div class="author-title">JEE Advanced AIR 24, IIT Bombay</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4 mb-4" data-aos="fade-up" data-aos-delay="300">
+                        <div class="testimonial-card">
+                            <p class="testimonial-text">The biology faculty at Excellent Coaching is exceptional. Their in-depth knowledge and regular tests helped me crack NEET with 720/720 marks.</p>
+                            <div class="testimonial-author">
+                                <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80" alt="Priya Patel" class="author-img" loading="lazy">
+                                <div>
+                                    <div class="author-name">Priya Patel</div>
+                                    <div class="author-title">NEET Topper, AIIMS Delhi</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4 mb-4" data-aos="fade-up" data-aos-delay="400">
+                        <div class="testimonial-card">
+                            <p class="testimonial-text">The mathematics program helped me develop strong problem-solving skills. I won gold at the International Math Olympiad thanks to my coaches.</p>
+                            <div class="testimonial-author">
+                                <img src="https://images.unsplash.com/photo-1542178243-bc20204b769f?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=880&q=80" alt="Arjun Mehta" class="author-img" loading="lazy">
+                                <div>
+                                    <div class="author-name">Arjun Mehta</div>
+                                    <div class="author-title">IMO Gold Medalist, MIT</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Admission Process Section -->
+        <section class="container section-padding" id="admission">
+            <h2 class="text-center section-title" data-aos="fade-up">Admission Process</h2>
+            <p class="text-center section-subtitle" data-aos="fade-up" data-aos-delay="100">Join our community of learners in just a few simple steps</p>
+            <div class="row">
+                <div class="col-lg-6 mb-5 mb-lg-0" data-aos="fade-right">
+                    <div class="card border-0 shadow-sm h-100">
+                        <div class="card-body p-4">
+                            <h4 class="mb-4">How to Apply</h4>
+                            <div class="d-flex mb-4">
+                                <div class="me-4">
+                                    <div class="bg-primary text-white rounded-circle d-flex align-items-center justify-content-center" style="width: 40px; height: 40px;">1</div>
+                                </div>
+                                <div>
+                                    <h5>Application Form</h5>
+                                    <p class="mb-0">Fill out our online application form or visit our campus to register.</p>
+                                </div>
+                            </div>
+                            <div class="d-flex mb-4">
+                                <div class="me-4">
+                                    <div class="bg-primary text-white rounded-circle d-flex align-items-center justify-content-center" style="width: 40px; height: 40px;">2</div>
+                                </div>
+                                <div>
+                                    <h5>Diagnostic Test</h5>
+                                    <p class="mb-0">Take our free diagnostic test to assess your current level.</p>
+                                </div>
+                            </div>
+                            <div class="d-flex mb-4">
+                                <div class="me-4">
+                                    <div class="bg-primary text-white rounded-circle d-flex align-items-center justify-content-center" style="width: 40px; height: 40px;">3</div>
+                                </div>
+                                <div>
+                                    <h5>Counseling Session</h5>
+                                    <p class="mb-0">Meet with our academic counselor to design your learning path.</p>
+                                </div>
+                            </div>
+                            <div class="d-flex">
+                                <div class="me-4">
+                                    <div class="bg-primary text-white rounded-circle d-flex align-items-center justify-content-center" style="width: 40px; height: 40px;">4</div>
+                                </div>
+                                <div>
+                                    <h5>Fee Payment</h5>
+                                    <p class="mb-0">Complete the admission by paying the course fees.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6" data-aos="fade-left">
+                    <div class="card border-0 shadow-sm h-100">
+                        <div class="card-body p-4">
+                            <h4 class="mb-4">Upcoming Batches</h4>
+                            <div class="table-responsive">
+                                <table class="table">
+                                    <thead>
+                                        <tr>
+                                            <th>Course</th>
+                                            <th>Start Date</th>
+                                            <th>Timings</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr>
+                                            <td>JEE Main & Advanced</td>
+                                            <td>June 15, 2023</td>
+                                            <td>4 PM - 7 PM</td>
+                                        </tr>
+                                        <tr>
+                                            <td>NEET Preparation</td>
+                                            <td>June 20, 2023</td>
+                                            <td>8 AM - 11 AM</td>
+                                        </tr>
+                                        <tr>
+                                            <td>CBSE Class 12</td>
+                                            <td>June 10, 2023</td>
+                                            <td>2 PM - 5 PM</td>
+                                        </tr>
+                                        <tr>
+                                            <td>Olympiad Foundation</td>
+                                            <td>July 1, 2023</td>
+                                            <td>10 AM - 1 PM</td>
+                                        </tr>
+                                        <tr>
+                                            <td>IELTS/TOEFL</td>
+                                            <td>June 25, 2023</td>
+                                            <td>6 PM - 8 PM</td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                            <div class="text-center mt-4">
+                                <a href="#" class="btn btn-primary-custom">Download Brochure</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Gallery Section -->
+        <section class="gallery-section section-padding" id="gallery">
+            <div class="container">
+                <h2 class="text-center section-title" data-aos="fade-up">Campus Gallery</h2>
+                <p class="text-center section-subtitle" data-aos="fade-up" data-aos-delay="100">Explore our world-class learning environment</p>
+                <div class="row">
+                    <div class="col-md-4 mb-4" data-aos="fade-up" data-aos-delay="200">
+                        <div class="gallery-item">
+                            <img src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80" alt="Modern Classrooms" class="img-fluid">
+                            <div class="gallery-overlay">
+                                <div class="gallery-caption">
+                                    <h5>Modern Classrooms</h5>
+                                    <p class="mb-0">Interactive learning spaces with smart boards</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4 mb-4" data-aos="fade-up" data-aos-delay="300">
+                        <div class="gallery-item">
+                            <img src="https://images.unsplash.com/photo-1581092918056-0c4c3acd3789?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80" alt="Science Labs" class="img-fluid">
+                            <div class="gallery-overlay">
+                                <div class="gallery-caption">
+                                    <h5>Science Labs</h5>
+                                    <p class="mb-0">Fully equipped physics and chemistry labs</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4 mb-4" data-aos="fade-up" data-aos-delay="400">
+                        <div class="gallery-item">
+                            <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80" alt="Computer Lab" class="img-fluid">
+                            <div class="gallery-overlay">
+                                <div class="gallery-caption">
+                                    <h5>Computer Lab</h5>
+                                    <p class="mb-0">High-tech computing facilities</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4 mb-4" data-aos="fade-up" data-aos-delay="200">
+                        <div class="gallery-item">
+                            <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1471&q=80" alt="Library" class="img-fluid">
+                            <div class="gallery-overlay">
+                                <div class="gallery-caption">
+                                    <h5>Library</h5>
+                                    <p class="mb-0">Extensive collection of reference books</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4 mb-4" data-aos="fade-up" data-aos-delay="300">
+                        <div class="gallery-item">
+                            <img src="https://images.unsplash.com/photo-1541178735493-479c1a27ed24?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1471&q=80" alt="Group Discussions" class="img-fluid">
+                            <div class="gallery-overlay">
+                                <div class="gallery-caption">
+                                    <h5>Group Discussions</h5>
+                                    <p class="mb-0">Collaborative learning sessions</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4 mb-4" data-aos="fade-up" data-aos-delay="400">
+                        <div class="gallery-item">
+                            <img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80" alt="Annual Events" class="img-fluid">
+                            <div class="gallery-overlay">
+                                <div class="gallery-caption">
+                                    <h5>Annual Events</h5>
+                                    <p class="mb-0">Science fairs and cultural programs</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="contact-section section-padding" id="contact">
+            <div class="container">
+                <h2 class="text-center section-title" data-aos="fade-up">Contact Us</h2>
+                <p class="text-center section-subtitle" data-aos="fade-up" data-aos-delay="100">We'd love to hear from you. Reach out for any inquiries or to schedule a visit.</p>
+                <div class="row">
+                    <div class="col-lg-5 mb-5 mb-lg-0" data-aos="fade-right">
+                        <div class="contact-info">
+                            <h3 class="contact-title">Get In Touch</h3>
+                            <div class="contact-detail">
+                                <div class="contact-icon">
+                                    <i class="fas fa-map-marker-alt"></i>
+                                </div>
+                                <div class="contact-text">
+                                    <h5>Our Location</h5>
+                                    <p>123 Education Street, Knowledge City, 10101</p>
+                                </div>
+                            </div>
+                            <div class="contact-detail">
+                                <div class="contact-icon">
+                                    <i class="fas fa-phone-alt"></i>
+                                </div>
+                                <div class="contact-text">
+                                    <h5>Phone Number</h5>
+                                    <p>+1 (555) 123-4567</p>
+                                </div>
+                            </div>
+                            <div class="contact-detail">
+                                <div class="contact-icon">
+                                    <i class="fas fa-envelope"></i>
+                                </div>
+                                <div class="contact-text">
+                                    <h5>Email Address</h5>
+                                    <p>info@excellentcoaching.com</p>
+                                </div>
+                            </div>
+                            <div class="contact-detail">
+                                <div class="contact-icon">
+                                    <i class="fas fa-clock"></i>
+                                </div>
+                                <div class="contact-text">
+                                    <h5>Working Hours</h5>
+                                    <p>Monday - Saturday: 8:00 AM - 8:00 PM</p>
+                                </div>
+                            </div>
+                            <div class="mt-4">
+                                <h5>Follow Us</h5>
+                                <div class="social-icons">
+                                    <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                                    <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                                    <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                                    <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                                    <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-7" data-aos="fade-left">
+                        <div class="contact-form">
+                            <h3 class="mb-4">Send Us a Message</h3>
+                            <form id="contactForm">
+                                <div class="row">
+                                    <div class="col-md-6">
+                                        <div class="form-group">
+                                            <input type="text" class="form-control" placeholder="Your Name" required>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <div class="form-group">
+                                            <input type="email" class="form-control" placeholder="Your Email" required>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="form-group">
+                                    <input type="text" class="form-control" placeholder="Subject">
+                                </div>
+                                <div class="form-group">
+                                    <textarea class="form-control" rows="5" placeholder="Your Message" required></textarea>
+                                </div>
+                                <button type="submit" class="btn btn-primary-custom">Send Message</button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-4 mb-5 mb-lg-0">
+                        <div class="footer-logo">
+                            <img src="EC.png" alt="Excellent Coaching Logo" style="height: 60px;">
+                            <div class="footer-brand">Excellent Coaching</div>
+                        </div>
+                        <p class="footer-about">Established in 2010, Excellent Coaching is a premier educational institute dedicated to academic excellence and holistic development of students.</p>
+                        <div class="social-icons">
+                            <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                            <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                            <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                            <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                        </div>
+                    </div>
+                    <div class="col-lg-2 col-md-4 mb-4 mb-md-0">
+                        <h3 class="footer-title">Quick Links</h3>
+                        <div class="footer-links">
+                            <ul>
+                                <li><a href="#home"><i class="fas fa-chevron-right"></i> Home</a></li>
+                                <li><a href="#courses"><i class="fas fa-chevron-right"></i> Courses</a></li>
+                                <li><a href="#faculty"><i class="fas fa-chevron-right"></i> Faculty</a></li>
+                                <li><a href="#admission"><i class="fas fa-chevron-right"></i> Admission</a></li>
+                                <li><a href="#testimonials"><i class="fas fa-chevron-right"></i> Testimonials</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="col-lg-2 col-md-4 mb-4 mb-md-0">
+                        <h3 class="footer-title">Courses</h3>
+                        <div class="footer-links">
+                            <ul>
+                                <li><a href="#"><i class="fas fa-chevron-right"></i> JEE Preparation</a></li>
+                                <li><a href="#"><i class="fas fa-chevron-right"></i> NEET Preparation</a></li>
+                                <li><a href="#"><i class="fas fa-chevron-right"></i> CBSE Classes</a></li>
+                                <li><a href="#"><i class="fas fa-chevron-right"></i> Olympiads</a></li>
+                                <li><a href="#"><i class="fas fa-chevron-right"></i> IELTS/TOEFL</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-4">
+                        <h3 class="footer-title">Contact Info</h3>
+                        <div class="footer-contact">
+                            <p><i class="fas fa-map-marker-alt"></i> 123 Education Street, Knowledge City, 10101</p>
+                            <p><i class="fas fa-phone-alt"></i> +1 (555) 123-4567</p>
+                            <p><i class="fas fa-envelope"></i> info@excellentcoaching.com</p>
+                            <p><i class="fas fa-clock"></i> Mon-Sat: 8:00 AM - 8:00 PM</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="copyright">
+                    <p>&copy; 2023 Excellent Coaching. All Rights Reserved. | Designed <i class="fas fa-heart text-danger"></i> By Muhammad Iqbal</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <a href="#" class="back-to-top" id="backToTop" aria-label="Back to top">
+        <i class="fas fa-arrow-up"></i>
+    </a>
+
+    <!-- Subject Modals -->
+    <!-- Physics Modal -->
+    <div class="modal fade" id="physicsModal" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-lg modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title"><i class="fas fa-atom"></i> Physics Program</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="row">
+                        <div class="col-md-6">
+                            <h5>Course Overview</h5>
+                            <p>Our Physics program is designed to build strong conceptual foundations while developing problem-solving skills for competitive exams. The curriculum covers all major topics from classical mechanics to modern physics.</p>
+                            
+                            <h5 class="mt-4">Key Features</h5>
+                            <ul>
+                                <li>Comprehensive coverage of JEE/NEET syllabus</li>
+                                <li>Daily practice problems with solutions</li>
+                                <li>Weekly doubt-clearing sessions</li>
+                                <li>Monthly progress tests</li>
+                                <li>Special focus on numerical problems</li>
+                                <li>Access to online question bank</li>
+                            </ul>
+                        </div>
+                        <div class="col-md-6">
+                            <h5>Syllabus Breakdown</h5>
+                            <div class="accordion" id="physicsAccordion">
+                                <div class="accordion-item">
+                                    <h2 class="accordion-header">
+                                        <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#physicsCollapseOne">
+                                            Mechanics
+                                        </button>
+                                    </h2>
+                                    <div id="physicsCollapseOne" class="accordion-collapse collapse show" data-bs-parent="#physicsAccordion">
+                                        <div class="accordion-body">
+                                            Kinematics, Laws of Motion, Work Energy Power, Rotational Dynamics, Gravitation
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="accordion-item">
+                                    <h2 class="accordion-header">
+                                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#physicsCollapseTwo">
+                                            Thermodynamics
+                                        </button>
+                                    </h2>
+                                    <div id="physicsCollapseTwo" class="accordion-collapse collapse" data-bs-parent="#physicsAccordion">
+                                        <div class="accordion-body">
+                                            Kinetic Theory, Heat Transfer, Thermodynamic Processes, Carnot Engine
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="accordion-item">
+                                    <h2 class="accordion-header">
+                                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#physicsCollapseThree">
+                                            Electromagnetism
+                                        </button>
+                                    </h2>
+                                    <div id="physicsCollapseThree" class="accordion-collapse collapse" data-bs-parent="#physicsAccordion">
+                                        <div class="accordion-body">
+                                            Electrostatics, Current Electricity, Magnetism, EMI, AC Circuits
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="accordion-item">
+                                    <h2 class="accordion-header">
+                                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#physicsCollapseFour">
+                                            Modern Physics
+                                        </button>
+                                    </h2>
+                                    <div id="physicsCollapseFour" class="accordion-collapse collapse" data-bs-parent="#physicsAccordion">
+                                        <div class="accordion-body">
+                                            Dual Nature, Atoms & Nuclei, Semiconductors, Communication Systems
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <h5 class="mt-4">Batch Details</h5>
+                            <table class="table table-bordered">
+                                <tr>
+                                    <th>Duration</th>
+                                    <td>12 months</td>
+                                </tr>
+                                <tr>
+                                    <th>Classes</th>
+                                    <td>3 per week (2 hrs each)</td>
+                                </tr>
+                                <tr>
+                                    <th>Batch Size</th>
+                                    <td>Max 25 students</td>
+                                </tr>
+                                <tr>
+                                    <th>Fees</th>
+                                    <td>₹25,000 per term</td>
+                                </tr>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                    <button type="button" class="btn btn-primary-custom">Enroll Now</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Math Modal -->
+    <div class="modal fade" id="mathModal" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-lg modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title"><i class="fas fa-square-root-alt"></i> Mathematics Program</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="row">
+                        <div class="col-md-6">
+                            <h5>Course Overview</h5>
+                            <p>Our Mathematics program builds strong foundational skills and advanced problem-solving abilities. The curriculum is designed to make complex mathematical concepts clear and approachable for all students.</p>
+                            
+                            <h5 class="mt-4">Key Features</h5>
+                            <ul>
+                                <li>Conceptual clarity through visualizations</li>
+                                <li>Daily problem-solving sessions</li>
+                                <li>Weekly mock tests with detailed analysis</li>
+                                <li>Special focus on JEE/Advanced problems</li>
+                                <li>Olympiad preparation modules</li>
+                                <li>Personalized doubt resolution</li>
+                            </ul>
+                        </div>
+                        <div class="col-md-6">
+                            <h5>Syllabus Breakdown</h5>
+                            <div class="accordion" id="mathAccordion">
+                                <div class="accordion-item">
+                                    <h2 class="accordion-header">
+                                        <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#mathCollapseOne">
+                                            Algebra
+                                        </button>
+                                    </h2>
+                                    <div id="mathCollapseOne" class="accordion-collapse collapse show" data-bs-parent="#mathAccordion">
+                                        <div class="accordion-body">
+                                            Quadratic Equations, Complex Numbers, Progressions, Permutations & Combinations
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="accordion-item">
+                                    <h2 class="accordion-header">
+                                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#mathCollapseTwo">
+                                            Calculus
+                                        </button>
+                                    </h2>
+                                    <div id="mathCollapseTwo" class="accordion-collapse collapse" data-bs-parent="#mathAccordion">
+                                        <div class="accordion-body">
+                                            Functions, Limits, Continuity, Differentiation, Integration, Differential Equations
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="accordion-item">
+                                    <h2 class="accordion-header">
+                                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#mathCollapseThree">
+                                            Coordinate Geometry
+                                        </button>
+                                    </h2>
+                                    <div id="mathCollapseThree" class="accordion-collapse collapse" data-bs-parent="#mathAccordion">
+                                        <div class="accordion-body">
+                                            Straight Lines, Circles, Parabola, Ellipse, Hyperbola
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="accordion-item">
+                                    <h2 class="accordion-header">
+                                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#mathCollapseFour">
+                                            Vectors & 3D Geometry
+                                        </button>
+                                    </h2>
+                                    <div id="mathCollapseFour" class="accordion-collapse collapse" data-bs-parent="#mathAccordion">
+                                        <div class="accordion-body">
+                                            Vector Algebra, 3D Coordinate Geometry, Direction Cosines
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <h5 class="mt-4">Batch Details</h5>
+                            <table class="table table-bordered">
+                                <tr>
+                                    <th>Duration</th>
+                                    <td>12 months</td>
+                                </tr>
+                                <tr>
+                                    <th>Classes</th>
+                                    <td>3 per week (2 hrs each)</td>
+                                </tr>
+                                <tr>
+                                    <th>Batch Size</th>
+                                    <td>Max 20 students</td>
+                                </tr>
+                                <tr>
+                                    <th>Fees</th>
+                                    <td>₹22,000 per term</td>
+                                </tr>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                    <button type="button" class="btn btn-primary-custom">Enroll Now</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Chemistry Modal -->
+    <div class="modal fade" id="chemistryModal" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-lg modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title"><i class="fas fa-flask"></i> Chemistry Program</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="row">
+                        <div class="col-md-6">
+                            <h5>Course Overview</h5>
+                            <p>Our Chemistry program makes complex concepts accessible through practical learning and real-world applications. The course covers physical, organic, and inorganic chemistry with equal emphasis.</p>
+                            
+                            <h5 class="mt-4">Key Features</h5>
+                            <ul>
+                                <li>Complete NEET/JEE syllabus coverage</li>
+                                <li>Regular lab sessions for practical understanding</li>
+                                <li>Chemical reaction mechanisms in detail</li>
+                                <li>Named reactions and their applications</li>
+                                <li>Periodic table trends and exceptions</li>
+                                <li>Previous year question analysis</li>
+                            </ul>
+                        </div>
+                        <div class="col-md-6">
+                            <h5>Syllabus Breakdown</h5>
+                            <div class="accordion" id="chemistryAccordion">
+                                <div class="accordion-item">
+                                    <h2 class="accordion-header">
+                                        <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#chemistryCollapseOne">
+                                            Physical Chemistry
+                                        </button>
+                                    </h2>
+                                    <div id="chemistryCollapseOne" class="accordion-collapse collapse show" data-bs-parent="#chemistryAccordion">
+                                        <div class="accordion-body">
+                                            Atomic Structure, Thermodynamics, Chemical Equilibrium, Electrochemistry
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="accordion-item">
+                                    <h2 class="accordion-header">
+                                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#chemistryCollapseTwo">
+                                            Organic Chemistry
+                                        </button>
+                                    </h2>
+                                    <div id="chemistryCollapseTwo" class="accordion-collapse collapse" data-bs-parent="#chemistryAccordion">
+                                        <div class="accordion-body">
+                                            GOC, Hydrocarbons, Halides, Alcohols, Carbonyl Compounds, Amines
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="accordion-item">
+                                    <h2 class="accordion-header">
+                                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#chemistryCollapseThree">
+                                            Inorganic Chemistry
+                                        </button>
+                                    </h2>
+                                    <div id="chemistryCollapseThree" class="accordion-collapse collapse" data-bs-parent="#chemistryAccordion">
+                                        <div class="accordion-body">
+                                            Periodic Table, Chemical Bonding, Coordination Compounds, Metallurgy
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="accordion-item">
+                                    <h2 class="accordion-header">
+                                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#chemistryCollapseFour">
+                                            Practical Chemistry
+                                        </button>
+                                    </h2>
+                                    <div id="chemistryCollapseFour" class="accordion-collapse collapse" data-bs-parent="#chemistryAccordion">
+                                        <div class="accordion-body">
+                                            Qualitative Analysis, Volumetric Analysis, Salt Analysis
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <h5 class="mt-4">Batch Details</h5>
+                            <table class="table table-bordered">
+                                <tr>
+                                    <th>Duration</th>
+                                    <td>12 months</td>
+                                </tr>
+                                <tr>
+                                    <th>Classes</th>
+                                    <td>3 per week (2 theory + 1 lab)</td>
+                                </tr>
+                                <tr>
+                                    <th>Batch Size</th>
+                                    <td>Max 20 students</td>
+                                </tr>
+                                <tr>
+                                    <th>Fees</th>
+                                    <td>₹28,000 per term</td>
+                                </tr>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                    <button type="button" class="btn btn-primary-custom">Enroll Now</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Biology Modal -->
+    <div class="modal fade" id="biologyModal" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-lg modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title"><i class="fas fa-dna"></i> Biology Program</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="row">
+                        <div class="col-md-6">
+                            <h5>Course Overview</h5>
+                            <p>Our Biology program provides in-depth coverage of botany, zoology, and human physiology for medical aspirants. The course emphasizes conceptual clarity and retention techniques for vast syllabus.</p>
+                            
+                            <h5 class="mt-4">Key Features</h5>
+                            <ul>
+                                <li>Complete NEET syllabus with NCERT focus</li>
+                                <li>Detailed diagrams and mnemonics</li>
+                                <li>Regular practice of previous year questions</li>
+                                <li>Special focus on human physiology</li>
+                                <li>Plant anatomy and morphology coverage</li>
+                                <li>Genetics and evolution in detail</li>
+                            </ul>
+                        </div>
+                        <div class="col-md-6">
+                            <h5>Syllabus Breakdown</h5>
+                            <div class="accordion" id="biologyAccordion">
+                                <div class="accordion-item">
+                                    <h2 class="accordion-header">
+                                        <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#biologyCollapseOne">
+                                            Botany
+                                        </button>
+                                    </h2>
+                                    <div id="biologyCollapseOne" class="accordion-collapse collapse show" data-bs-parent="#biologyAccordion">
+                                        <div class="accordion-body">
+                                            Plant Anatomy, Morphology, Physiology, Reproduction, Genetics, Ecology
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="accordion-item">
+                                    <h2 class="accordion-header">
+                                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#biologyCollapseTwo">
+                                            Zoology
+                                        </button>
+                                    </h2>
+                                    <div id="biologyCollapseTwo" class="accordion-collapse collapse" data-bs-parent="#biologyAccordion">
+                                        <div class="accordion-body">
+                                            Animal Diversity, Structural Organization, Human Physiology, Reproduction
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="accordion-item">
+                                    <h2 class="accordion-header">
+                                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#biologyCollapseThree">
+                                            Human Physiology
+                                        </button>
+                                    </h2>
+                                    <div id="biologyCollapseThree" class="accordion-collapse collapse" data-bs-parent="#biologyAccordion">
+                                        <div class="accordion-body">
+                                            Digestion, Respiration, Circulation, Excretion, Nervous System, Endocrine
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="accordion-item">
+                                    <h2 class="accordion-header">
+                                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#biologyCollapseFour">
+                                            Biotechnology
+                                        </button>
+                                    </h2>
+                                    <div id="biologyCollapseFour" class="accordion-collapse collapse" data-bs-parent="#biologyAccordion">
+                                        <div class="accordion-body">
+                                            Principles, Processes, Applications, Genomics, DNA Technology
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <h5 class="mt-4">Batch Details</h5>
+                            <table class="table table-bordered">
+                                <tr>
+                                    <th>Duration</th>
+                                    <td>12 months</td>
+                                </tr>
+                                <tr>
+                                    <th>Classes</th>
+                                    <td>4 per week (2 hrs each)</td>
+                                </tr>
+                                <tr>
+                                    <th>Batch Size</th>
+                                    <td>Max 30 students</td>
+                                </tr>
+                                <tr>
+                                    <th>Fees</th>
+                                    <td>₹20,000 per term</td>
+                                </tr>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                    <button type="button" class="btn btn-primary-custom">Enroll Now</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- English Modal -->
+    <div class="modal fade" id="englishModal" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-lg modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title"><i class="fas fa-language"></i> English Program</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="row">
+                        <div class="col-md-6">
+                            <h5>Course Overview</h5>
+                            <p>Our English program enhances language proficiency and literary appreciation for academic and competitive purposes. The course focuses on all aspects of language learning - reading, writing, listening and speaking.</p>
+                            
+                            <h5 class="mt-4">Key Features</h5>
+                            <ul>
+                                <li>Comprehensive grammar coverage</li>
+                                <li>Reading comprehension strategies</li>
+                                <li>Creative writing techniques</li>
+                                <li>Public speaking and communication</li>
+                                <li>Literature analysis</li>
+                                <li>IELTS/TOEFL preparation</li>
+                            </ul>
+                        </div>
+                        <div class="col-md-6">
+                            <h5>Syllabus Breakdown</h5>
+                            <div class="accordion" id="englishAccordion">
+                                <div class="accordion-item">
+                                    <h2 class="accordion-header">
+                                        <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#englishCollapseOne">
+                                            Grammar & Composition
+                                        </button>
+                                    </h2>
+                                    <div id="englishCollapseOne" class="accordion-collapse collapse show" data-bs-parent="#englishAccordion">
+                                        <div class="accordion-body">
+                                            Tenses, Modals, Determiners, Clauses, Sentence Transformation, Error Correction
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="accordion-item">
+                                    <h2 class="accordion-header">
+                                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#englishCollapseTwo">
+                                            Reading Comprehension
+                                        </button>
+                                    </h2>
+                                    <div id="englishCollapseTwo" class="accordion-collapse collapse" data-bs-parent="#englishAccordion">
+                                        <div class="accordion-body">
+                                            Unseen Passages, Poetry Analysis, Inference Questions, Vocabulary Building
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="accordion-item">
+                                    <h2 class="accordion-header">
+                                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#englishCollapseThree">
+                                            Writing Skills
+                                        </button>
+                                    </h2>
+                                    <div id="englishCollapseThree" class="accordion-collapse collapse" data-bs-parent="#englishAccordion">
+                                        <div class="accordion-body">
+                                            Essays, Letters, Reports, Articles, Story Writing, Summarizing
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="accordion-item">
+                                    <h2 class="accordion-header">
+                                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#englishCollapseFour">
+                                            Literature
+                                        </button>
+                                    </h2>
+                                    <div id="englishCollapseFour" class="accordion-collapse collapse" data-bs-parent="#englishAccordion">
+                                        <div class="accordion-body">
+                                            Prose, Poetry, Drama, Literary Devices, Critical Appreciation
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <h5 class="mt-4">Batch Details</h5>
+                            <table class="table table-bordered">
+                                <tr>
+                                    <th>Duration</th>
+                                    <td>6-12 months</td>
+                                </tr>
+                                <tr>
+                                    <th>Classes</th>
+                                    <td>2 per week (1.5 hrs each)</td>
+                                </tr>
+                                <tr>
+                                    <th>Batch Size</th>
+                                    <td>Max 15 students</td>
+                                </tr>
+                                <tr>
+                                    <th>Fees</th>
+                                    <td>₹15,000 per term</td>
+                                </tr>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                    <button type="button" class="btn btn-primary-custom">Enroll Now</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Computer Science Modal -->
+    <div class="modal fade" id="csModal" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-lg modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title"><i class="fas fa-laptop-code"></i> Computer Science Program</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="row">
+                        <div class="col-md-6">
+                            <h5>Course Overview</h5>
+                            <p>Our Computer Science program prepares students for the digital age with hands-on programming experience and theoretical foundations. The course covers everything from basic programming to advanced concepts.</p>
+                            
+                            <h5 class="mt-4">Key Features</h5>
+                            <ul>
+                                <li>Python and Java programming</li>
+                                <li>Data structures and algorithms</li>
+                                <li>Web development fundamentals</li>
+                                <li>Database management systems</li>
+                                <li>Computer networks basics</li>
+                                <li>Problem-solving techniques</li>
+                            </ul>
+                        </div>
+                        <div class="col-md-6">
+                            <h5>Syllabus Breakdown</h5>
+                            <div class="accordion" id="csAccordion">
+                                <div class="accordion-item">
+                                    <h2 class="accordion-header">
+                                        <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#csCollapseOne">
+                                            Programming Fundamentals
+                                        </button>
+                                    </h2>
+                                    <div id="csCollapseOne" class="accordion-collapse collapse show" data-bs-parent="#csAccordion">
+                                        <div class="accordion-body">
+                                            Python Basics, Control Structures, Functions, OOP Concepts, File Handling
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="accordion-item">
+                                    <h2 class="accordion-header">
+                                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#csCollapseTwo">
+                                            Data Structures
+                                        </button>
+                                    </h2>
+                                    <div id="csCollapseTwo" class="accordion-collapse collapse" data-bs-parent="#csAccordion">
+                                        <div class="accordion-body">
+                                            Arrays, Stacks, Queues, Linked Lists, Trees, Graphs, Hashing
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="accordion-item">
+                                    <h2 class="accordion-header">
+                                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#csCollapseThree">
+                                            Algorithms
+                                        </button>
+                                    </h2>
+                                    <div id="csCollapseThree" class="accordion-collapse collapse" data-bs-parent="#csAccordion">
+                                        <div class="accordion-body">
+                                            Searching, Sorting, Recursion, Dynamic Programming, Greedy Algorithms
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="accordion-item">
+                                    <h2 class="accordion-header">
+                                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#csCollapseFour">
+                                            Web Development
+                                        </button>
+                                    </h2>
+                                    <div id="csCollapseFour" class="accordion-collapse collapse" data-bs-parent="#csAccordion">
+                                        <div class="accordion-body">
+                                            HTML, CSS, JavaScript, Bootstrap, Basic PHP, Database Connectivity
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <h5 class="mt-4">Batch Details</h5>
+                            <table class="table table-bordered">
+                                <tr>
+                                    <th>Duration</th>
+                                    <td>12 months</td>
+                                </tr>
+                                <tr>
+                                    <th>Classes</th>
+                                    <td>2 theory + 2 lab sessions per week</td>
+                                </tr>
+                                <tr>
+                                    <th>Batch Size</th>
+                                    <td>Max 15 students</td>
+                                </tr>
+                                <tr>
+                                    <th>Fees</th>
+                                    <td>₹30,000 per term</td>
+                                </tr>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                    <button type="button" class="btn btn-primary-custom">Enroll Now</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Authentication Modal -->
+    <div class="modal fade" id="authModal" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header border-0">
+                    <h5 class="modal-title" id="authModalLabel">Welcome to Excellent Coaching</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body p-4">
+                    <!-- Tabs Navigation -->
+                    <ul class="nav nav-tabs nav-justified mb-4" id="authTabs" role="tablist">
+                        <li class="nav-item" role="presentation">
+                            <button class="nav-link active" id="signin-tab" data-bs-toggle="tab" data-bs-target="#signin" type="button">Sign In</button>
+                        </li>
+                        <li class="nav-item" role="presentation">
+                            <button class="nav-link" id="signup-tab" data-bs-toggle="tab" data-bs-target="#signup" type="button">Sign Up</button>
+                        </li>
+                    </ul>
+                    
+                    <!-- Tab Content -->
+                    <div class="tab-content ">
+                        <!-- Sign In Form -->
+                        <div class="tab-pane fade show active " id="signin" role="tabpanel">
+                            <form id="loginForm">
+                                <div class="mb-3">
+                                    <input type="email" class="form-control" placeholder="Email Address" required>
+                                </div>
+                                <div class="mb-3">
+                                    <input type="password" class="form-control" placeholder="Password" required>
+                                </div>
+                                <div class="d-flex justify-content-between mb-3">
+                                    <div class="form-check">
+                                        <input class="form-check-input" type="checkbox" id="rememberMe">
+                                        <label class="form-check-label" for="rememberMe">Remember me</label>
+                                    </div>
+                                    <a href="#forgot-password" class="text-primary">Forgot password?</a>
+                                </div>
+                                <button type="submit" class="btn btn-primary-custom w-100">Sign In</button>
+                            </form>
+                        </div>
+                        
+                        <!-- Sign Up Form -->
+                        <div class="tab-pane fade" id="signup" role="tabpanel">
+                            <form id="registerForm">
+                                <div class="row mb-3">
+                                    <div class="col-md-6">
+                                        <input type="text" class="form-control" placeholder="First Name" required>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <input type="text" class="form-control" placeholder="Last Name" required>
+                                    </div>
+                                </div>
+                                <div class="mb-3">
+                                    <input type="email" class="form-control" placeholder="Email Address" required>
+                                </div>
+                                <div class="mb-3">
+                                    <input type="password" class="form-control" placeholder="Password" required>
+                                </div>
+                                <div class="mb-3">
+                                    <input type="password" class="form-control" placeholder="Confirm Password" required>
+                                </div>
+                                <div class="form-check mb-3">
+                                    <input class="form-check-input" type="checkbox" id="terms" required>
+                                    <label class="form-check-label" for="terms">I agree to the <a href="#terms">Terms & Conditions</a></label>
+                                </div>
+                                <button type="submit" class="btn btn-primary-custom w-100">Create Account</button>
+                            </form>
+                        </div>
+                    </div>
+                    
+                    <div class="text-center mt-4">
+                        <p class="text-muted">Or continue with</p>
+                        <div class="d-flex justify-content-center gap-3">
+                            <a href="#" class="btn btn-outline-secondary rounded-circle social-btn"><i class="fab fa-google"></i></a>
+                            <a href="#" class="btn btn-outline-secondary rounded-circle social-btn"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#" class="btn btn-outline-secondary rounded-circle social-btn"><i class="fab fa-apple"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- jQuery -->
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    
+    <!-- Bootstrap JS Bundle with Popper -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-C6RzsynM9kWDrMNeT87bh95OGNyZPhcTNXj1NW7RuBCsyN/o0jlpcV8Qyq46cDfL" crossorigin="anonymous"></script>
+    
+    <!-- AOS Animation Library -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    
+    <!-- Main JavaScript -->
+    <script>
+        // Initialize AOS animation library
+        AOS.init({
+            duration: 800,
+            easing: 'ease-in-out',
+            once: true
+        });
+        
+        // Dark Mode Toggle using jQuery
+        $(document).ready(function() {
+            const modeToggle = $('#modeToggle');
+            const body = $('body');
+            
+            // Check for saved user preference
+            if (localStorage.getItem('darkMode') === 'enabled') {
+                body.addClass('dark-mode');
+                modeToggle.html('<i class="fas fa-sun"></i>');
+            }
+            
+            modeToggle.on('click', function() {
+                body.toggleClass('dark-mode');
+                
+                if (body.hasClass('dark-mode')) {
+                    localStorage.setItem('darkMode', 'enabled');
+                    modeToggle.html('<i class="fas fa-sun"></i>');
+                } else {
+                    localStorage.setItem('darkMode', 'disabled');
+                    modeToggle.html('<i class="fas fa-moon"></i>');
+                }
+            });
+            
+            // Back to Top Button
+            const backToTop = $('#backToTop');
+            
+            $(window).on('scroll', function() {
+                if ($(window).scrollTop() > 300) {
+                    backToTop.addClass('active');
+                } else {
+                    backToTop.removeClass('active');
+                }
+            });
+            
+            backToTop.on('click', function(e) {
+                e.preventDefault();
+                $('html, body').animate({ scrollTop: 0 }, 'smooth');
+            });
+            
+            // Smooth scrolling for navigation links
+            $('a[href^="#"]').on('click', function(e) {
+                e.preventDefault();
+                
+                const targetId = $(this).attr('href');
+                if (targetId === '#') return;
+                
+                const targetElement = $(targetId);
+                if (targetElement.length) {
+                    $('html, body').animate({
+                        scrollTop: targetElement.offset().top - 80
+                    }, 'smooth');
+                    
+                    // Update active nav link
+                    $('.nav-link').removeClass('active');
+                    $(this).addClass('active');
+                }
+            });
+            
+            // Scroll spy to highlight active nav link
+            $(window).on('scroll', function() {
+                let current = '';
+                
+                $('section').each(function() {
+                    const sectionTop = $(this).offset().top;
+                    const sectionHeight = $(this).height();
+                    
+                    if ($(window).scrollTop() >= sectionTop - 100) {
+                        current = $(this).attr('id');
+                    }
+                });
+                
+                $('.nav-link').each(function() {
+                    $(this).removeClass('active');
+                    if ($(this).attr('href') === `#${current}`) {
+                        $(this).addClass('active');
+                    }
+                });
+            });
+            
+            // Lazy loading for images
+            if ("IntersectionObserver" in window) {
+                let lazyImageObserver = new IntersectionObserver(function(entries, observer) {
+                    entries.forEach(function(entry) {
+                        if (entry.isIntersecting) {
+                            let lazyImage = entry.target;
+                            lazyImage.src = lazyImage.dataset.src;
+                            lazyImage.classList.remove("lazy");
+                            lazyImageObserver.unobserve(lazyImage);
+                        }
+                    });
+                });
+        
+                $("img.lazy").each(function() {
+                    lazyImageObserver.observe(this);
+                });
+            }
+            
+            // Form submission handling
+            $('#contactForm').on('submit', function(e) {
+                e.preventDefault();
+                
+                // Here you would typically send the form data to a server
+                // For demo purposes, we'll just show an alert
+                alert('Thank you for your message! We will get back to you soon.');
+                $(this).trigger("reset");
+            });
+
+            // User Authentication Modal
+            const authModal = new bootstrap.Modal(document.getElementById('authModal'));
+            const userAuthBtn = document.getElementById('userAuthBtn');
+            
+            if (userAuthBtn) {
+                userAuthBtn.addEventListener('click', function() {
+                    authModal.show();
+                });
+            }
+            
+            // Form submission handling for auth forms
+            const loginForm = document.getElementById('loginForm');
+            const registerForm = document.getElementById('registerForm');
+            
+            if (loginForm) {
+                loginForm.addEventListener('submit', function(e) {
+                    e.preventDefault();
+                    // Add your login logic here
+                    console.log('Login form submitted');
+                    authModal.hide();
+                });
+            }
+            
+            if (registerForm) {
+                registerForm.addEventListener('submit', function(e) {
+                    e.preventDefault();
+                    // Add your registration logic here
+                    console.log('Registration form submitted');
+                    authModal.hide();
+                });
+            }
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,590 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Excellent Coaching - Premier educational institute for JEE, NEET, CBSE & competitive exam preparation">
+    <title>All Courses | Excellent Coaching</title>
+    
+    <!-- Preload Critical Resources -->
+    <link rel="preload" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" as="style">
+    <link rel="preload" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" as="style">
+    <link rel="preload" href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" as="style">
+    
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <style>
+    :root {
+        --primary-blue: #2a52be;
+        --dark-blue: #1a3a8f;
+        --accent-gold: #d4af37;
+        --light-gold: #f5e6ab;
+        --pure-white: #ffffff;
+        --light-gray: #f8f9fa;
+        --dark-bg: #121212;
+        --dark-card: #1e1e1e;
+        --dark-text: #e0e0e0;
+        --transition: all 0.4s cubic-bezier(0.25, 0.8, 0.25, 1);
+    }
+
+    /* Base Styles */
+    body {
+        font-family: 'Poppins', sans-serif;
+        background-color: var(--pure-white);
+        color: #333;
+        line-height: 1.6;
+        transition: var(--transition);
+    }
+
+    body.dark-mode {
+        background-color: var(--dark-bg);
+        color: var(--dark-text);
+    }
+
+    .dark-mode .card-text,
+    .dark-mode .section-subtitle {
+        color: var(--dark-text) !important;
+    }
+
+    .dark-mode .text-dark,
+    .dark-mode .text-black {
+        color: var(--dark-text) !important;
+    }
+
+    /* Section Styles */
+    .section-padding {
+        padding: 5rem 0;
+    }
+
+    .section-title {
+        font-family: 'Playfair Display', serif;
+        font-size: 2.5rem;
+        font-weight: 700;
+        margin-bottom: 1.5rem;
+        color: var(--primary-blue);
+        position: relative;
+        display: inline-block;
+    }
+
+    body.dark-mode .section-title {
+        color: var(--accent-gold);
+    }
+
+    .section-title:after {
+        content: '';
+        position: absolute;
+        bottom: -15px;
+        left: 50%;
+        transform: translateX(-50%);
+        width: 80px;
+        height: 4px;
+        background-color: var(--accent-gold);
+        border-radius: 2px;
+    }
+
+    body.dark-mode .section-title:after {
+        background-color: var(--primary-blue);
+    }
+
+    .section-subtitle {
+        font-size: 1.1rem;
+        color: #666;
+        max-width: 700px;
+        margin: 0 auto 3rem auto;
+        text-align: center;
+    }
+
+    /* Course Cards */
+    .subject-card {
+        border: none;
+        border-radius: 12px;
+        overflow: hidden;
+        box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+        transition: var(--transition);
+        margin-bottom: 30px;
+        background-color: var(--pure-white);
+        height: 100%;
+    }
+
+    body.dark-mode .subject-card {
+        background-color: var(--dark-card);
+        box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+    }
+
+    .subject-card:hover {
+        transform: translateY(-10px);
+        box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+    }
+
+    .subject-icon {
+        font-size: 2.8rem;
+        margin-bottom: 1.5rem;
+        color: var(--primary-blue);
+        transition: var(--transition);
+    }
+
+    body.dark-mode .subject-icon {
+        color: var(--accent-gold);
+    }
+
+    .subject-card:hover .subject-icon {
+        transform: scale(1.1);
+    }
+
+    .card-title {
+        font-weight: 700;
+        color: var(--primary-blue);
+        margin-bottom: 1rem;
+        font-size: 1.4rem;
+    }
+
+    body.dark-mode .card-title {
+        color: var(--accent-gold);
+    }
+
+    .card-text {
+        color: #666;
+        margin-bottom: 1.5rem;
+    }
+
+    .card-highlight {
+        background-color: rgba(212, 175, 55, 0.1);
+        padding: 8px 15px;
+        border-radius: 5px;
+        font-size: 0.9rem;
+        color: #555;
+        display: inline-block;
+        margin-bottom: 1rem;
+    }
+
+    body.dark-mode .card-highlight {
+        background-color: rgba(212, 175, 55, 0.2);
+        color: var(--dark-text);
+    }
+
+    /* Buttons */
+    .btn-primary-custom {
+        background-color: var(--accent-gold);
+        color: #333;
+        border: none;
+        padding: 12px 32px;
+        font-weight: 600;
+        border-radius: 50px;
+        transition: var(--transition);
+        box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+    }
+
+    .btn-primary-custom:hover {
+        background-color: #e6c52e;
+        transform: translateY(-3px);
+        box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+    }
+
+    /* Navigation */
+    .navbar {
+        background-color: var(--primary-blue) !important;
+        transition: var(--transition);
+    }
+
+    body.dark-mode .navbar {
+        background-color: #1a1a2e !important;
+    }
+
+    .nav-link {
+        color: rgba(255, 255, 255, 0.85) !important;
+        font-weight: 500;
+        transition: var(--transition);
+        margin: 0 8px;
+        padding: 0.5rem 1rem !important;
+        border-radius: 50px;
+    }
+
+    .nav-link:hover, 
+    .nav-link.active {
+        color: var(--pure-white) !important;
+        background-color: rgba(255, 255, 255, 0.15);
+        transform: translateY(-2px);
+    }
+
+    /* Dark Mode Toggle */
+    .mode-toggle {
+        background: none;
+        border: none;
+        font-size: 1.4rem;
+        color: white;
+        cursor: pointer;
+        transition: var(--transition);
+        width: 40px;
+        height: 40px;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+    
+    .mode-toggle:hover {
+        background-color: rgba(255, 255, 255, 0.1);
+        color: var(--accent-gold);
+        transform: scale(1.1);
+    }
+
+    /* Footer */
+    footer {
+        background: linear-gradient(135deg, var(--primary-blue), var(--dark-blue));
+        color: white;
+        padding: 4rem 0 0;
+        position: relative;
+        transition: var(--transition);
+    }
+    
+    body.dark-mode footer {
+        background: linear-gradient(135deg, #1a1a2e, #16213e);
+    }
+    
+    .footer-title {
+        font-size: 1.5rem;
+        font-weight: 700;
+        margin-bottom: 1.5rem;
+        position: relative;
+        display: inline-block;
+    }
+    
+    .footer-title:after {
+        content: '';
+        position: absolute;
+        bottom: -8px;
+        left: 0;
+        width: 50px;
+        height: 3px;
+        background-color: var(--accent-gold);
+    }
+    
+    .footer-about {
+        opacity: 0.9;
+        margin-bottom: 1.5rem;
+    }
+    
+    .footer-links a {
+        color: rgba(255, 255, 255, 0.85);
+        text-decoration: none;
+        transition: var(--transition);
+        display: flex;
+        align-items: center;
+    }
+    
+    .footer-links a:hover {
+        color: var(--accent-gold);
+        transform: translateX(5px);
+    }
+    
+    .footer-contact p {
+        display: flex;
+        align-items: flex-start;
+        margin-bottom: 1rem;
+        opacity: 0.9;
+    }
+    
+    .copyright {
+        border-top: 1px solid rgba(255, 255, 255, 0.1);
+        padding-top: 1.5rem;
+        margin-top: 3rem;
+        text-align: center;
+        opacity: 0.8;
+        font-size: 0.9rem;
+    }
+
+    /* Responsive Adjustments */
+    @media (max-width: 1199.98px) {
+        .section-title {
+            font-size: 2.2rem;
+        }
+    }
+
+    @media (max-width: 991.98px) {
+        .section-padding {
+            padding: 4rem 0;
+        }
+    }
+
+    @media (max-width: 767.98px) {
+        .section-title {
+            font-size: 2rem;
+        }
+    }
+
+    @media (max-width: 575.98px) {
+        .section-title {
+            font-size: 1.8rem;
+        }
+        
+        .btn-primary-custom {
+            padding: 10px 20px;
+            font-size: 0.9rem;
+        }
+    }
+</style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark">
+        <div class="container">
+            <a class="navbar-brand" href="EC (1).html">
+                <div class="d-flex align-items-center">
+                    <img src="EC.png" alt="Excellent Coaching Logo" height="40" class="me-2">
+                    <span>Excellent Coaching</span>
+                </div>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="EC (1).html">🏠 Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="Courses.html">📚 Courses</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="EC (1).html#faculty">👨‍🏫 Faculty</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="EC (1).html#contact">📞 Contact</a>
+                    </li>
+                    <li class="nav-item ms-2">
+                        <button class="mode-toggle" id="modeToggle" aria-label="Toggle dark mode">
+                            <i class="fas fa-moon"></i>
+                        </button>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <section class="all-courses section-padding">
+            <div class="container">
+                <h1 class="text-center section-title">Our Courses</h1>
+                <p class="text-center section-subtitle">Designed to help you achieve academic excellence and competitive success</p>
+                
+                <div class="row">
+                    <!-- Course 1 -->
+                    <div class="col-lg-4 col-md-6 mb-4">
+                        <div class="card subject-card h-100">
+                            <div class="card-body text-center p-4">
+                                <div class="subject-icon">🧲</div>
+                                <h3 class="card-title">Physics</h3>
+                                <span class="card-highlight">JEE | NEET | Boards</span>
+                                <p class="card-text">Master classical mechanics, thermodynamics, electromagnetism, and modern physics with our structured program.</p>
+                                <a href="#physics-details" class="btn btn-primary-custom">Learn More</a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Course 2 -->
+                    <div class="col-lg-4 col-md-6 mb-4">
+                        <div class="card subject-card h-100">
+                            <div class="card-body text-center p-4">
+                                <div class="subject-icon">➗</div>
+                                <h3 class="card-title">Mathematics</h3>
+                                <span class="card-highlight">JEE | CBSE | ICSE</span>
+                                <p class="card-text">From algebra to calculus, we make complex mathematical concepts clear and approachable.</p>
+                                <a href="#math-details" class="btn btn-primary-custom">Learn More</a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Course 3 -->
+                    <div class="col-lg-4 col-md-6 mb-4">
+                        <div class="card subject-card h-100">
+                            <div class="card-body text-center p-4">
+                                <div class="subject-icon">🧪</div>
+                                <h3 class="card-title">Chemistry</h3>
+                                <span class="card-highlight">NEET | JEE | Olympiad</span>
+                                <p class="card-text">Explore physical, organic, and inorganic chemistry with our hands-on learning approach.</p>
+                                <a href="#chemistry-details" class="btn btn-primary-custom">Learn More</a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Course 4 -->
+                    <div class="col-lg-4 col-md-6 mb-4">
+                        <div class="card subject-card h-100">
+                            <div class="card-body text-center p-4">
+                                <div class="subject-icon">🧬</div>
+                                <h3 class="card-title">Biology</h3>
+                                <span class="card-highlight">NEET | AIIMS | Boards</span>
+                                <p class="card-text">Comprehensive coverage of botany, zoology, and human physiology for medical aspirants.</p>
+                                <a href="#biology-details" class="btn btn-primary-custom">Learn More</a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Course 5 -->
+                    <div class="col-lg-4 col-md-6 mb-4">
+                        <div class="card subject-card h-100">
+                            <div class="card-body text-center p-4">
+                                <div class="subject-icon">📖</div>
+                                <h3 class="card-title">English</h3>
+                                <span class="card-highlight">IELTS | TOEFL | Boards</span>
+                                <p class="card-text">Enhance your language skills, literature analysis, and communication abilities.</p>
+                                <a href="#english-details" class="btn btn-primary-custom">Learn More</a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Course 6 -->
+                    <div class="col-lg-4 col-md-6 mb-4">
+                        <div class="card subject-card h-100">
+                            <div class="card-body text-center p-4">
+                                <div class="subject-icon">💻</div>
+                                <h3 class="card-title">Computer Science</h3>
+                                <span class="card-highlight">JEE | B.Tech | Olympiad</span>
+                                <p class="card-text">Master programming, algorithms, data structures, and modern computing concepts.</p>
+                                <a href="#cs-details" class="btn btn-primary-custom">Learn More</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="text-center mt-5">
+                    <a href="EC (1).html#contact" class="btn btn-primary-custom btn-lg px-5">Enquire About Admission</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 mb-5 mb-lg-0">
+                    <div class="footer-logo">
+                        <img src="assets/EC-logo-optimized.webp" alt="Excellent Coaching Logo" style="height: 60px;">
+                        <div class="footer-brand">Excellent Coaching</div>
+                    </div>
+                    <p class="footer-about">Established in 2010, Excellent Coaching is a premier educational institute dedicated to academic excellence and holistic development of students.</p>
+                    <div class="social-icons">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-4 mb-4 mb-md-0">
+                    <h3 class="footer-title">Quick Links</h3>
+                    <div class="footer-links">
+                        <ul>
+                            <li><a href="EC (1).html"><i class="fas fa-chevron-right"></i> Home</a></li>
+                            <li><a href="Courses.html"><i class="fas fa-chevron-right"></i> Courses</a></li>
+                            <li><a href="Faculty.html"><i class="fas fa-chevron-right"></i> Faculty</a></li>
+                            <li><a href="EC (1).html#admission"><i class="fas fa-chevron-right"></i> Admission</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-4 mb-4 mb-md-0">
+                    <h3 class="footer-title">Courses</h3>
+                    <div class="footer-links">
+                        <ul>
+                            <li><a href="#"><i class="fas fa-chevron-right"></i> JEE Preparation</a></li>
+                            <li><a href="#"><i class="fas fa-chevron-right"></i> NEET Preparation</a></li>
+                            <li><a href="#"><i class="fas fa-chevron-right"></i> CBSE Classes</a></li>
+                            <li><a href="#"><i class="fas fa-chevron-right"></i> Olympiads</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-4">
+                    <h3 class="footer-title">Contact Info</h3>
+                    <div class="footer-contact">
+                        <p><i class="fas fa-map-marker-alt"></i> 123 Education Street, Knowledge City, 10101</p>
+                        <p><i class="fas fa-phone-alt"></i> +1 (555) 123-4567</p>
+                        <p><i class="fas fa-envelope"></i> info@excellentcoaching.com</p>
+                        <p><i class="fas fa-clock"></i> Mon-Sat: 8:00 AM - 8:00 PM</p>
+                    </div>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2023 Excellent Coaching. All Rights Reserved. | Designed with <i class="fas fa-heart text-danger"></i>By Muhammad Iqbal</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <a href="#" class="back-to-top" id="backToTop" aria-label="Back to top">
+        <i class="fas fa-arrow-up"></i>
+    </a>
+
+    <!-- jQuery -->
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    
+    <!-- Bootstrap JS Bundle with Popper -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- Main JavaScript -->
+    <script>
+        // Dark Mode Toggle
+        $(document).ready(function() {
+            const modeToggle = $('#modeToggle');
+            const body = $('body');
+            
+            // Check for saved user preference
+            if (localStorage.getItem('darkMode') === 'enabled') {
+                body.addClass('dark-mode');
+                modeToggle.html('<i class="fas fa-sun"></i>');
+            }
+            
+            modeToggle.on('click', function() {
+                body.toggleClass('dark-mode');
+                
+                if (body.hasClass('dark-mode')) {
+                    localStorage.setItem('darkMode', 'enabled');
+                    modeToggle.html('<i class="fas fa-sun"></i>');
+                } else {
+                    localStorage.setItem('darkMode', 'disabled');
+                    modeToggle.html('<i class="fas fa-moon"></i>');
+                }
+            });
+            
+            // Back to Top Button
+            const backToTop = $('#backToTop');
+            
+            $(window).on('scroll', function() {
+                if ($(window).scrollTop() > 300) {
+                    backToTop.addClass('active');
+                } else {
+                    backToTop.removeClass('active');
+                }
+            });
+            
+            backToTop.on('click', function(e) {
+                e.preventDefault();
+                $('html, body').animate({ scrollTop: 0 }, 'smooth');
+            });
+            
+            // Smooth scrolling for navigation links
+            $('a[href^="#"]').on('click', function(e) {
+                e.preventDefault();
+                
+                const targetId = $(this).attr('href');
+                if (targetId === '#') return;
+                
+                const targetElement = $(targetId);
+                if (targetElement.length) {
+                    $('html, body').animate({
+                        scrollTop: targetElement.offset().top - 80
+                    }, 'smooth');
+                }
+            });
+        });
+    </script>
+</body>
+</html>

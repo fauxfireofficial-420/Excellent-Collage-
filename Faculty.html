@@ -1,0 +1,1053 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Excellent Coaching - Meet our expert faculty members for JEE, NEET, CBSE & competitive exam preparation">
+    <title>Our Faculty | Excellent Coaching</title>
+    
+    <!-- Preload Critical Resources -->
+    <link rel="preload" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" as="style">
+    <link rel="preload" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" as="style">
+    <link rel="preload" href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" as="style">
+    
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- AOS Animation Library -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <style>
+        :root {
+            --primary-blue: #2a52be;
+            --dark-blue: #1a3a8f;
+            --accent-gold: #d4af37;
+            --light-gold: #f5e6ab;
+            --pure-white: #ffffff;
+            --light-gray: #f8f9fa;
+            --dark-bg: #121212;
+            --dark-card: #1e1e1e;
+            --dark-text: #e0e0e0;
+            --transition: all 0.4s cubic-bezier(0.25, 0.8, 0.25, 1);
+        }
+        
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: var(--pure-white);
+            color: #333;
+            line-height: 1.6;
+        }
+        
+        body.dark-mode {
+            background-color: var(--dark-bg);
+            color: var(--dark-text);
+        }
+        
+        /* Dark Mode Text Visibility */
+        .dark-mode {
+            color: var(--dark-text) !important;
+        }
+        
+        .dark-mode .faculty-bio,
+        .dark-mode .department-description,
+        .dark-mode .form-control,
+        .dark-mode .table,
+        .dark-mode .accordion-body,
+        .dark-mode .section-subtitle,
+        .dark-mode .contact-text p,
+        .dark-mode .footer-about,
+        .dark-mode .footer-contact p,
+        .dark-mode .copyright {
+            color: var(--dark-text) !important;
+        }
+        
+        .dark-mode .text-dark,
+        .dark-mode .text-black {
+            color: var(--dark-text) !important;
+        }
+        
+        /* Header Styles */
+        .header {
+            background: linear-gradient(135deg, var(--primary-blue), var(--dark-blue));
+            padding: 0.8rem 0;
+            box-shadow: 0 4px 18px rgba(0, 0, 0, 0.1);
+            position: sticky;
+            top: 0;
+            z-index: 1030;
+            transition: var(--transition);
+        }
+        
+        .dark-mode .header {
+            background: linear-gradient(135deg, #1a1a2e, #16213e);
+            box-shadow: 0 4px 18px rgba(0, 0, 0, 0.3);
+        }
+        
+        .logo-container {
+            display: flex;
+            align-items: center;
+        }
+        
+        .logo-img {
+            height: 60px;
+            width: auto;
+            margin-right: 15px;
+        }
+        
+        .brand-name {
+            font-size: 1.8rem;
+            font-weight: 700;
+            color: var(--pure-white);
+            text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.2);
+            letter-spacing: 0.5px;
+            margin-bottom: 0;
+        }
+        
+        .brand-tagline {
+            font-size: 0.9rem;
+            color: var(--light-gold);
+            font-weight: 300;
+            letter-spacing: 0.5px;
+            margin-bottom: 0;
+        }
+        
+        /* Navigation */
+        .navbar {
+            background-color: var(--primary-blue) !important;
+        }
+        
+        .dark-mode .navbar {
+            background-color: #1a1a2e !important;
+        }
+        
+        .nav-link {
+            color: rgba(255, 255, 255, 0.85) !important;
+            font-weight: 500;
+            transition: var(--transition);
+            margin: 0 8px;
+            padding: 0.5rem 1rem !important;
+            border-radius: 50px;
+            letter-spacing: 0.5px;
+        }
+        
+        .nav-link:hover, 
+        .nav-link.active {
+            color: var(--pure-white) !important;
+            background-color: rgba(255, 255, 255, 0.15);
+            transform: translateY(-2px);
+        }
+        
+        .nav-emoji {
+            font-size: 1.2rem;
+            margin-right: 8px;
+            vertical-align: middle;
+        }
+        
+        .nav-link:hover .nav-emoji {
+            color: var(--accent-gold);
+        }
+        
+        /* Dark Mode Toggle */
+        .mode-toggle {
+            background: none;
+            border: none;
+            font-size: 1.4rem;
+            color: white;
+            cursor: pointer;
+            transition: var(--transition);
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        
+        .mode-toggle:hover {
+            background-color: rgba(255, 255, 255, 0.1);
+            color: var(--accent-gold);
+            transform: scale(1.1);
+        }
+        
+        /* Faculty Hero Section */
+        .faculty-hero {
+            background: linear-gradient(rgba(42, 82, 190, 0.9), rgba(26, 58, 143, 0.9)), 
+                        url('https://images.unsplash.com/photo-1523050854058-8df90110c9f1?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80');
+            background-size: cover;
+            background-position: center;
+            color: white;
+            padding: 8rem 0;
+            position: relative;
+        }
+        
+        .dark-mode .faculty-hero {
+            background: linear-gradient(rgba(26, 26, 46, 0.9), rgba(22, 33, 62, 0.9)), 
+                        url('https://images.unsplash.com/photo-1523050854058-8df90110c9f1?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80');
+        }
+        
+        .hero-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.4);
+        }
+        
+        .hero-content {
+            position: relative;
+            z-index: 2;
+        }
+        
+        .hero-title {
+            font-size: 3.5rem;
+            font-weight: 700;
+            margin-bottom: 1.5rem;
+            line-height: 1.2;
+            text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.3);
+        }
+        
+        .hero-subtitle {
+            font-size: 1.3rem;
+            opacity: 0.95;
+            margin-bottom: 2.5rem;
+            max-width: 700px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        
+        /* Department Sections */
+        .department-section {
+            padding: 5rem 0;
+        }
+        
+        .department-section.bg-light {
+            background-color: var(--light-gray) !important;
+        }
+        
+        .dark-mode .department-section.bg-light {
+            background-color: #1a1a1a !important;
+        }
+        
+        .department-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.5rem;
+            font-weight: 700;
+            margin-bottom: 1.5rem;
+            color: var(--primary-blue);
+            position: relative;
+            display: inline-block;
+        }
+        
+        .dark-mode .department-title {
+            color: var(--accent-gold);
+        }
+        
+        .department-title:after {
+            content: '';
+            position: absolute;
+            bottom: -15px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80px;
+            height: 4px;
+            background-color: var(--accent-gold);
+            border-radius: 2px;
+        }
+        
+        .dark-mode .department-title:after {
+            background-color: var(--primary-blue);
+        }
+        
+        .department-description {
+            font-size: 1.1rem;
+            color: #666;
+            max-width: 700px;
+            margin: 0 auto 3rem auto;
+            text-align: center;
+        }
+        
+        /* Faculty Cards */
+        .faculty-card {
+            border: none;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+            transition: var(--transition);
+            margin-bottom: 30px;
+            background-color: var(--pure-white);
+        }
+        
+        .dark-mode .faculty-card {
+            background-color: var(--dark-card);
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+        }
+        
+        .faculty-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+        }
+        
+        .faculty-img {
+            width: 100%;
+            height: 280px;
+            object-fit: cover;
+        }
+        
+        .faculty-body {
+            padding: 1.5rem;
+        }
+        
+        .faculty-name {
+            font-weight: 700;
+            color: var(--primary-blue);
+            margin-bottom: 0.5rem;
+            font-size: 1.4rem;
+        }
+        
+        .dark-mode .faculty-name {
+            color: var(--accent-gold);
+        }
+        
+        .faculty-title {
+            color: var(--accent-gold);
+            font-weight: 500;
+            margin-bottom: 1rem;
+            font-size: 0.95rem;
+        }
+        
+        .faculty-bio {
+            color: #666;
+            margin-bottom: 1.5rem;
+            font-size: 0.95rem;
+        }
+        
+        .social-links a {
+            color: #666;
+            margin-right: 12px;
+            font-size: 1.1rem;
+            transition: var(--transition);
+        }
+        
+        .dark-mode .social-links a {
+            color: #aaa;
+        }
+        
+        .social-links a:hover {
+            color: var(--primary-blue);
+            transform: translateY(-3px);
+        }
+        
+        .dark-mode .social-links a:hover {
+            color: var(--accent-gold);
+        }
+        
+        /* Buttons */
+        .btn-primary-custom {
+            background-color: var(--accent-gold);
+            color: #333;
+            border: none;
+            padding: 12px 32px;
+            font-weight: 600;
+            border-radius: 50px;
+            transition: var(--transition);
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+            letter-spacing: 0.5px;
+        }
+        
+        .btn-primary-custom:hover {
+            background-color: #e6c52e;
+            transform: translateY(-3px);
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+            color: #333;
+        }
+        
+        /* Footer */
+        .footer {
+            background: linear-gradient(135deg, var(--primary-blue), var(--dark-blue));
+            color: white;
+            padding: 4rem 0 0;
+            position: relative;
+        }
+        
+        .dark-mode .footer {
+            background: linear-gradient(135deg, #1a1a2e, #16213e);
+        }
+        
+        .footer:before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: url('https://images.unsplash.com/photo-1523050854058-8df90110c9f1?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80') center/cover;
+            opacity: 0.1;
+        }
+        
+        .footer-content {
+            position: relative;
+            z-index: 2;
+        }
+        
+        .footer-title {
+            font-size: 1.5rem;
+            font-weight: 700;
+            margin-bottom: 1.5rem;
+            position: relative;
+            display: inline-block;
+        }
+        
+        .footer-title:after {
+            content: '';
+            position: absolute;
+            bottom: -8px;
+            left: 0;
+            width: 50px;
+            height: 3px;
+            background-color: var(--accent-gold);
+        }
+        
+        .footer-logo {
+            display: flex;
+            align-items: center;
+            margin-bottom: 1.5rem;
+        }
+        
+        .footer-brand {
+            font-size: 1.5rem;
+            font-weight: 700;
+        }
+        
+        .footer-about {
+            opacity: 0.9;
+            margin-bottom: 1.5rem;
+        }
+        
+        .footer-links ul {
+            list-style: none;
+            padding-left: 0;
+        }
+        
+        .footer-links li {
+            margin-bottom: 0.8rem;
+        }
+        
+        .footer-links a {
+            color: rgba(255, 255, 255, 0.85);
+            text-decoration: none;
+            transition: var(--transition);
+            display: flex;
+            align-items: center;
+        }
+        
+        .footer-links a:hover {
+            color: var(--accent-gold);
+            transform: translateX(5px);
+        }
+        
+        .footer-links a i {
+            margin-right: 8px;
+            font-size: 0.8rem;
+        }
+        
+        .footer-contact p {
+            display: flex;
+            align-items: flex-start;
+            margin-bottom: 1rem;
+            opacity: 0.9;
+        }
+        
+        .footer-contact i {
+            margin-right: 10px;
+            color: var(--accent-gold);
+            margin-top: 3px;
+        }
+        
+        .social-icons a {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 40px;
+            height: 40px;
+            background-color: rgba(255, 255, 255, 0.1);
+            color: white;
+            border-radius: 50%;
+            margin-right: 10px;
+            transition: var(--transition);
+        }
+        
+        .social-icons a:hover {
+            background-color: var(--accent-gold);
+            color: #333;
+            transform: translateY(-5px);
+        }
+        
+        .copyright {
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            padding-top: 1.5rem;
+            margin-top: 3rem;
+            text-align: center;
+            opacity: 0.8;
+            font-size: 0.9rem;
+        }
+        
+        /* Back to Top Button */
+        .back-to-top {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            width: 50px;
+            height: 50px;
+            background-color: var(--accent-gold);
+            color: #333;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.2rem;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+            z-index: 99;
+            opacity: 0;
+            visibility: hidden;
+            transition: var(--transition);
+        }
+        
+        .back-to-top.active {
+            opacity: 1;
+            visibility: visible;
+        }
+        
+        .back-to-top:hover {
+            background-color: #e6c52e;
+            transform: translateY(-3px);
+        }
+        
+        /* Responsive Adjustments */
+        @media (max-width: 1199.98px) {
+            .hero-title {
+                font-size: 3rem;
+            }
+            
+            .department-title {
+                font-size: 2.2rem;
+            }
+        }
+        
+        @media (max-width: 991.98px) {
+            .hero-title {
+                font-size: 2.8rem;
+            }
+            
+            .hero-subtitle {
+                font-size: 1.1rem;
+            }
+        }
+        
+        @media (max-width: 767.98px) {
+            .header {
+                padding: 0.6rem 0;
+            }
+            
+            .brand-name {
+                font-size: 1.5rem;
+            }
+            
+            .brand-tagline {
+                font-size: 0.75rem;
+            }
+            
+            .hero-title {
+                font-size: 2.2rem;
+            }
+            
+            .hero-subtitle {
+                font-size: 1rem;
+            }
+            
+            .department-title {
+                font-size: 1.8rem;
+            }
+        }
+        
+        @media (max-width: 575.98px) {
+            .hero-title {
+                font-size: 1.8rem;
+            }
+            
+            .btn-primary-custom {
+                padding: 10px 20px;
+                font-size: 0.9rem;
+                display: block;
+                width: 100%;
+                margin-bottom: 1rem;
+            }
+            
+            .department-title {
+                font-size: 1.6rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header Section -->
+    <header class="header">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-4 col-md-6 logo-container">
+                    <img src="EC.png" alt="Excellent Coaching Logo" class="logo-img">
+                    <div>
+                        <div class="brand-name">Excellent Coaching</div>
+                        <div class="brand-tagline">Where Excellence Meets Education</div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 order-lg-2 order-md-3 order-3 text-end">
+                    <button class="mode-toggle" id="modeToggle" aria-label="Toggle dark mode">
+                        <i class="fas fa-moon"></i>
+                    </button>
+                </div>
+                <div class="col-lg-4 col-md-12 order-lg-3 order-md-2 order-2 mt-md-3 mt-lg-0">
+                    <div class="search-bar">
+                        <input type="text" class="form-control search-input" placeholder="Search faculty..." aria-label="Search faculty">
+                        <button class="btn search-btn" type="submit" aria-label="Search">
+                            <i class="fas fa-search"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+    
+    <!-- Main Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark" aria-label="Main navigation">
+        <div class="container">
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav mx-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="EC (1).html"><span class="nav-emoji">🏠</span> Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="Courses.html"><span class="nav-emoji">📚</span> Courses</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="Faculty.html"><span class="nav-emoji">👨‍🏫</span> Faculty</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="EC (1).html#admission"><span class="nav-emoji">📝</span> Admission</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="EC (1).html#contact"><span class="nav-emoji">📞</span> Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Faculty Hero Section -->
+    <section class="faculty-hero">
+        <div class="hero-overlay"></div>
+        <div class="container text-center hero-content" data-aos="fade-up">
+            <h1 class="hero-title">Meet Our Distinguished Faculty</h1>
+            <p class="hero-subtitle">Learn from the most experienced and qualified educators in their respective fields</p>
+        </div>
+    </section>
+
+    <!-- Physics Department -->
+    <section class="department-section" id="physics" data-aos="fade-up">
+        <div class="container">
+            <h2 class="text-center department-title">Physics Department</h2>
+            <p class="text-center department-description">Our physics faculty brings decades of experience preparing students for competitive exams</p>
+            <div class="row">
+                <div class="col-md-4 mb-4" data-aos="fade-up" data-aos-delay="100">
+                    <div class="faculty-card">
+                        <img src="https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=687&q=80" alt="Dr. Robert Johnson" class="faculty-img" loading="lazy">
+                        <div class="faculty-body">
+                            <h5 class="faculty-name">Dr. Robert Johnson</h5>
+                            <div class="faculty-title">Physics Department Head</div>
+                            <p class="faculty-bio">PhD in Physics from MIT with 15 years of teaching experience. Specializes in quantum mechanics and thermodynamics.</p>
+                            <div class="social-links">
+                                <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                                <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                                <a href="#" aria-label="Email"><i class="fas fa-envelope"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-md-4 mb-4" data-aos="fade-up" data-aos-delay="200">
+                    <div class="faculty-card">
+                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=687&q=80" alt="Prof. Michael Chen" class="faculty-img" loading="lazy">
+                        <div class="faculty-body">
+                            <h5 class="faculty-name">Prof. Michael Chen</h5>
+                            <div class="faculty-title">Senior Physics Faculty</div>
+                            <p class="faculty-bio">Specialist in electromagnetism and modern physics with 10 years of JEE Advanced teaching experience.</p>
+                            <div class="social-links">
+                                <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                                <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                                <a href="#" aria-label="Email"><i class="fas fa-envelope"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-md-4 mb-4" data-aos="fade-up" data-aos-delay="300">
+                    <div class="faculty-card">
+                        <img src="https://images.unsplash.com/photo-1551836022-d5d88e9218df?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=687&q=80" alt="Dr. Priya Sharma" class="faculty-img" loading="lazy">
+                        <div class="faculty-body">
+                            <h5 class="faculty-name">Dr. Priya Sharma</h5>
+                            <div class="faculty-title">Physics Faculty</div>
+                            <p class="faculty-bio">PhD in Astrophysics with 8 years experience. Specializes in mechanics and wave optics.</p>
+                            <div class="social-links">
+                                <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                                <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                                <a href="#" aria-label="Email"><i class="fas fa-envelope"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mathematics Department -->
+    <section class="department-section bg-light" id="math" data-aos="fade-up">
+        <div class="container">
+            <h2 class="text-center department-title">Mathematics Department</h2>
+            <p class="text-center department-description">Our mathematics experts make complex concepts approachable and engaging</p>
+            <div class="row">
+                <div class="col-md-4 mb-4" data-aos="fade-up" data-aos-delay="100">
+                    <div class="faculty-card">
+                        <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=687&q=80" alt="Prof. Sarah Williams" class="faculty-img" loading="lazy">
+                        <div class="faculty-body">
+                            <h5 class="faculty-name">Prof. Sarah Williams</h5>
+                            <div class="faculty-title">Mathematics Department Head</div>
+                            <p class="faculty-bio">MSc in Mathematics from Cambridge with 10 years experience. Expert in calculus and mathematical modeling.</p>
+                            <div class="social-links">
+                                <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                                <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                                <a href="#" aria-label="Email"><i class="fas fa-envelope"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-md-4 mb-4" data-aos="fade-up" data-aos-delay="200">
+                    <div class="faculty-card">
+                        <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=688&q=80" alt="Prof. David Kim" class="faculty-img" loading="lazy">
+                        <div class="faculty-body">
+                            <h5 class="faculty-name">Prof. David Kim</h5>
+                            <div class="faculty-title">Senior Mathematics Faculty</div>
+                            <p class="faculty-bio">Specialist in algebra and number theory with 12 years of experience preparing students for competitive exams.</p>
+                            <div class="social-links">
+                                <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                                <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                                <a href="#" aria-label="Email"><i class="fas fa-envelope"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-md-4 mb-4" data-aos="fade-up" data-aos-delay="300">
+                    <div class="faculty-card">
+                        <img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=687&q=80" alt="Dr. Raj Patel" class="faculty-img" loading="lazy">
+                        <div class="faculty-body">
+                            <h5 class="faculty-name">Dr. Raj Patel</h5>
+                            <div class="faculty-title">Mathematics Faculty</div>
+                            <p class="faculty-bio">PhD in Applied Mathematics with expertise in coordinate geometry and probability.</p>
+                            <div class="social-links">
+                                <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                                <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                                <a href="#" aria-label="Email"><i class="fas fa-envelope"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Chemistry Department -->
+    <section class="department-section" id="chemistry" data-aos="fade-up">
+        <div class="container">
+            <h2 class="text-center department-title">Chemistry Department</h2>
+            <p class="text-center department-description">Hands-on learning approach for physical, organic and inorganic chemistry</p>
+            <div class="row">
+                <div class="col-md-4 mb-4" data-aos="fade-up" data-aos-delay="100">
+                    <div class="faculty-card">
+                        <img src="https://images.unsplash.com/photo-1544717305-2782549b5136?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=687&q=80" alt="Dr. Emily Chen" class="faculty-img" loading="lazy">
+                        <div class="faculty-body">
+                            <h5 class="faculty-name">Dr. Emily Chen</h5>
+                            <div class="faculty-title">Chemistry Department Head</div>
+                            <p class="faculty-bio">PhD in Organic Chemistry from Stanford. 12 years experience teaching chemistry at premier institutes.</p>
+                            <div class="social-links">
+                                <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                                <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                                <a href="#" aria-label="Email"><i class="fas fa-envelope"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-md-4 mb-4" data-aos="fade-up" data-aos-delay="200">
+                    <div class="faculty-card">
+                        <img src="https://images.unsplash.com/photo-1573497620053-ea5300f94f21?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=687&q=80" alt="Prof. Anil Kumar" class="faculty-img" loading="lazy">
+                        <div class="faculty-body">
+                            <h5 class="faculty-name">Prof. Anil Kumar</h5>
+                            <div class="faculty-title">Senior Chemistry Faculty</div>
+                            <p class="faculty-bio">Expert in physical chemistry with 9 years of experience. Known for his innovative teaching methods.</p>
+                            <div class="social-links">
+                                <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                                <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                                <a href="#" aria-label="Email"><i class="fas fa-envelope"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-md-4 mb-4" data-aos="fade-up" data-aos-delay="300">
+                    <div class="faculty-card">
+                        <img src="https://images.unsplash.com/photo-1594824476967-48c8b964273f?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=687&q=80" alt="Dr. Maria Rodriguez" class="faculty-img" loading="lazy">
+                        <div class="faculty-body">
+                            <h5 class="faculty-name">Dr. Maria Rodriguez</h5>
+                            <div class="faculty-title">Chemistry Faculty</div>
+                            <p class="faculty-bio">Specializes in inorganic chemistry with a focus on transition metals and coordination compounds.</p>
+                            <div class="social-links">
+                                <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                                <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                                <a href="#" aria-label="Email"><i class="fas fa-envelope"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Biology Department -->
+    <section class="department-section bg-light" id="biology" data-aos="fade-up">
+        <div class="container">
+            <h2 class="text-center department-title">Biology Department</h2>
+            <p class="text-center department-description">Comprehensive coverage for medical aspirants and biology enthusiasts</p>
+            <div class="row">
+                <div class="col-md-4 mb-4" data-aos="fade-up" data-aos-delay="100">
+                    <div class="faculty-card">
+                        <img src="https://images.unsplash.com/photo-1580894732444-8ecded7900cd?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80" alt="Dr. James Wilson" class="faculty-img" loading="lazy">
+                        <div class="faculty-body">
+                            <h5 class="faculty-name">Dr. James Wilson</h5>
+                            <div class="faculty-title">Biology Department Head</div>
+                            <p class="faculty-bio">PhD in Molecular Biology with 14 years of teaching experience. Specializes in genetics and biotechnology.</p>
+                            <div class="social-links">
+                                <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                                <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                                <a href="#" aria-label="Email"><i class="fas fa-envelope"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-md-4 mb-4" data-aos="fade-up" data-aos-delay="200">
+                    <div class="faculty-card">
+                        <img src="https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=687&q=80" alt="Dr. Lisa Wong" class="faculty-img" loading="lazy">
+                        <div class="faculty-body">
+                            <h5 class="faculty-name">Dr. Lisa Wong</h5>
+                            <div class="faculty-title">Senior Biology Faculty</div>
+                            <p class="faculty-bio">Expert in human physiology and plant biology with 8 years of NEET teaching experience.</p>
+                            <div class="social-links">
+                                <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                                <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                                <a href="#" aria-label="Email"><i class="fas fa-envelope"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-md-4 mb-4" data-aos="fade-up" data-aos-delay="300">
+                    <div class="faculty-card">
+                        <img src="https://images.unsplash.com/photo-1551836022-d5d88e9218df?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=687&q=80" alt="Prof. Arun Mehta" class="faculty-img" loading="lazy">
+                        <div class="faculty-body">
+                            <h5 class="faculty-name">Prof. Arun Mehta</h5>
+                            <div class="faculty-title">Biology Faculty</div>
+                            <p class="faculty-bio">Specializes in ecology and evolution with a focus on environmental applications.</p>
+                            <div class="social-links">
+                                <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                                <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                                <a href="#" aria-label="Email"><i class="fas fa-envelope"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-4 mb-5 mb-lg-0">
+                        <div class="footer-logo">
+                            <img src="assets/EC-logo-optimized.webp" alt="Excellent Coaching Logo" style="height: 60px;">
+                            <div class="footer-brand">Excellent Coaching</div>
+                        </div>
+                        <p class="footer-about">Established in 2010, Excellent Coaching is a premier educational institute dedicated to academic excellence and holistic development of students.</p>
+                        <div class="social-icons">
+                            <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                            <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                            <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                            <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                        </div>
+                    </div>
+                    <div class="col-lg-2 col-md-4 mb-4 mb-md-0">
+                        <h3 class="footer-title">Quick Links</h3>
+                        <div class="footer-links">
+                            <ul>
+                                <li><a href="EC (1).html"><i class="fas fa-chevron-right"></i> Home</a></li>
+                                <li><a href="Courses.html"><i class="fas fa-chevron-right"></i> Courses</a></li>
+                                <li><a href="Faculty.html"><i class="fas fa-chevron-right"></i> Faculty</a></li>
+                                <li><a href="EC (1).html#admission"><i class="fas fa-chevron-right"></i> Admission</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="col-lg-2 col-md-4 mb-4 mb-md-0">
+                        <h3 class="footer-title">Courses</h3>
+                        <div class="footer-links">
+                            <ul>
+                                <li><a href="#"><i class="fas fa-chevron-right"></i> JEE Preparation</a></li>
+                                <li><a href="#"><i class="fas fa-chevron-right"></i> NEET Preparation</a></li>
+                                <li><a href="#"><i class="fas fa-chevron-right"></i> CBSE Classes</a></li>
+                                <li><a href="#"><i class="fas fa-chevron-right"></i> Olympiads</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-4">
+                        <h3 class="footer-title">Contact Info</h3>
+                        <div class="footer-contact">
+                            <p><i class="fas fa-map-marker-alt"></i> 123 Education Street, Knowledge City, 10101</p>
+                            <p><i class="fas fa-phone-alt"></i> +1 (555) 123-4567</p>
+                            <p><i class="fas fa-envelope"></i> info@excellentcoaching.com</p>
+                            <p><i class="fas fa-clock"></i> Mon-Sat: 8:00 AM - 8:00 PM</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="copyright">
+                    <p>&copy; 2023 Excellent Coaching. All Rights Reserved. | Designed with <i class="fas fa-heart text-danger"></i>By Muhammad Iqbal</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <a href="#" class="back-to-top" id="backToTop" aria-label="Back to top">
+        <i class="fas fa-arrow-up"></i>
+    </a>
+
+    <!-- jQuery -->
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    
+    <!-- Bootstrap JS Bundle with Popper -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-C6RzsynM9kWDrMNeT87bh95OGNyZPhcTNXj1NW7RuBCsyN/o0jlpcV8Qyq46cDfL" crossorigin="anonymous"></script>
+    
+    <!-- AOS Animation Library -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    
+    <!-- Main JavaScript -->
+    <script>
+        // Initialize AOS animation library
+        AOS.init({
+            duration: 800,
+            easing: 'ease-in-out',
+            once: true
+        });
+        
+        // Dark Mode Toggle using jQuery
+        $(document).ready(function() {
+            const modeToggle = $('#modeToggle');
+            const body = $('body');
+            
+            // Check for saved user preference
+            if (localStorage.getItem('darkMode') === 'enabled') {
+                body.addClass('dark-mode');
+                modeToggle.html('<i class="fas fa-sun"></i>');
+            }
+            
+            modeToggle.on('click', function() {
+                body.toggleClass('dark-mode');
+                
+                if (body.hasClass('dark-mode')) {
+                    localStorage.setItem('darkMode', 'enabled');
+                    modeToggle.html('<i class="fas fa-sun"></i>');
+                } else {
+                    localStorage.setItem('darkMode', 'disabled');
+                    modeToggle.html('<i class="fas fa-moon"></i>');
+                }
+            });
+            
+            // Back to Top Button
+            const backToTop = $('#backToTop');
+            
+            $(window).on('scroll', function() {
+                if ($(window).scrollTop() > 300) {
+                    backToTop.addClass('active');
+                } else {
+                    backToTop.removeClass('active');
+                }
+            });
+            
+            backToTop.on('click', function(e) {
+                e.preventDefault();
+                $('html, body').animate({ scrollTop: 0 }, 'smooth');
+            });
+            
+            // Smooth scrolling for navigation links
+            $('a[href^="#"]').on('click', function(e) {
+                e.preventDefault();
+                
+                const targetId = $(this).attr('href');
+                if (targetId === '#') return;
+                
+                const targetElement = $(targetId);
+                if (targetElement.length) {
+                    $('html, body').animate({
+                        scrollTop: targetElement.offset().top - 80
+                    }, 'smooth');
+                    
+                    // Update active nav link
+                    $('.nav-link').removeClass('active');
+                    $(this).addClass('active');
+                }
+            });
+            
+            // Scroll spy to highlight active nav link
+            $(window).on('scroll', function() {
+                let current = '';
+                
+                $('section').each(function() {
+                    const sectionTop = $(this).offset().top;
+                    const sectionHeight = $(this).height();
+                    
+                    if ($(window).scrollTop() >= sectionTop - 100) {
+                        current = $(this).attr('id');
+                    }
+                });
+                
+                $('.nav-link').each(function() {
+                    $(this).removeClass('active');
+                    if ($(this).attr('href') === `#${current}`) {
+                        $(this).addClass('active');
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+</html>
